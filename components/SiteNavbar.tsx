@@ -43,7 +43,7 @@ export function SiteNavbar() {
               <MenuItems className="absolute right-0 top-full min-w-[200px] max-w-[250px] bg-black/90 p-4 shadow-lg origin-top-right">
                 <MenuItem>
                   <Link
-                    href="/about/about-us"
+                    href="#about-us"
                     className="block px-3 py-2 text-gray-200 hover:text-white hover:bg-white/10 transition-colors"
                   >
                     About Us
