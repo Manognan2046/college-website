@@ -51,27 +51,31 @@ export function SiteNavbar() {
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[200px] gap-2 p-4 md:w-[200px] md:grid-cols-1 lg:w-[200px]">
-                      <ListItem
-                        href="/about/about-us"
-                        title="About Us"
-                      ></ListItem>
-                      <ListItem
-                        href="/about/history"
-                        title="Our History"
-                        className="bg-transparent"
-                      ></ListItem>
-                      <ListItem
-                        href="/about/faculty"
-                        title="Faculty"
-                        className="bg-transparent"
-                      >
-                      </ListItem>
-                      <ListItem
-                        href="/about/campus"
-                        title="Campus"
-                        className="bg-transparent"
-                      >
-                      </ListItem>
+                      <Link href = '#about-us' passHref>
+                        <ListItem
+                          title="About Us"
+                        ></ListItem>
+                      </Link>
+                      <Link href='#our-history' passHref>
+                        <ListItem
+                          title="Our History"
+                          className="bg-transparent"
+                        ></ListItem>
+                      </Link>
+                      <Link href='#faculty' passHref>
+                        <ListItem
+                          title="Faculty"
+                          className="bg-transparent"
+                        >
+                        </ListItem>
+                      </Link>
+                      <Link href='#campus' passHref>
+                        <ListItem
+                          title="Campus"
+                          className="bg-transparent"
+                        >
+                        </ListItem>
+                      </Link>
                     </ul>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
@@ -81,10 +85,11 @@ export function SiteNavbar() {
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[200px] gap-2 p-4 md:w-[200px] md:grid-cols-1 lg:w-[200px]">
-                      <ListItem
-                        href="/academics/departments"
-                        title="Departments"
-                      ></ListItem>
+                      <Link href='/academics/departments' passHref>
+                        <ListItem
+                          title="Departments"
+                        ></ListItem>
+                      </Link>
                     </ul>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
@@ -94,37 +99,43 @@ export function SiteNavbar() {
                   </NavigationMenuTrigger>
                   <NavigationMenuContent>
                     <ul className="grid w-[200px] gap-3 p-4 md:w-[200px] md:grid-cols-1 lg:w-[200px]">
-                      <ListItem
-                        href="/programs/undergraduate"
-                        title="Undergraduate"
-                      >
-                        Bachelor's degree programs across various disciplines.
-                      </ListItem>
-                      <ListItem href="/programs/graduate" title="Graduate">
-                        Master's and doctoral programs for advanced study.
-                      </ListItem>
-                      <ListItem href="/programs/online" title="Online Learning">
-                        Flexible online programs for working professionals.
-                      </ListItem>
-                      <ListItem
-                        href="/programs/continuing"
-                        title="Continuing Education"
-                      >
-                        Professional development and lifelong learning
-                        opportunities.
-                      </ListItem>
+                      <Link href='/programs/undergraduate' passHref>
+                        <ListItem
+                          title="Undergraduate"
+                        >
+                          Bachelor's degree programs across various disciplines.
+                        </ListItem>
+                      </Link>
+                      <Link href='/programs/graduate' passHref>
+                        <ListItem  title="Graduate">
+                          Master's and doctoral programs for advanced study.
+                        </ListItem>
+                      </Link>
+                      <Link href="/programs/online" passHref>
+                        <ListItem  title="Online Learning">
+                          Flexible online programs for working professionals.
+                        </ListItem>
+                      </Link>
+                      <Link href="/programs/continuing" passHref>
+                        <ListItem
+                          title="Continuing Education"
+                        >
+                          Professional development and lifelong learning
+                          opportunities.
+                        </ListItem>
+                      </Link>
                     </ul>
                   </NavigationMenuContent>
                 </NavigationMenuItem>
                 <NavigationMenuItem>
-                  <Link href="/admissions">
+                  <Link href="/admissions" passHref>
                     <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-white/10 hover:text-white focus:bg-white/10 focus:text-white focus:outline-none disabled:pointer-events-none disabled:opacity-50">
                       Admissions
                     </NavigationMenuLink>
                   </Link>
                 </NavigationMenuItem>
                 <NavigationMenuItem>
-                  <Link href="/contact">
+                  <Link href="/contact" passHref>
                     <NavigationMenuLink className="group inline-flex h-10 w-max items-center justify-center rounded-md bg-transparent px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-white/10 hover:text-white focus:bg-white/10 focus:text-white focus:outline-none disabled:pointer-events-none disabled:opacity-50">
                       Contact
                     </NavigationMenuLink>
