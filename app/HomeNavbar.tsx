@@ -10,7 +10,7 @@ export default function HomeNavbar() {
     return (
       <div className="relative w-full h-[56.25vw] max-h-screen overflow-hidden">
         <Image
-          src="/slide1.jpg"
+          src="/college/slide1.jpg"
           alt="Background"
           fill
           priority

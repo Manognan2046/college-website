@@ -14,7 +14,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         <div className="flex items-center">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Image
-              src="/logo.jpg"
+              src="/logo/logo.jpg"
               alt="College Logo"
               width={240}
               height={80}

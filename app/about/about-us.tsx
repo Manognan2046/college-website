@@ -2,7 +2,7 @@ import React from 'react'
 
 const AboutUs = () => {
   return (
-    <div className="hero bg-base-200 min-h-screen bg-white">
+    <div className="hero min-h-screen bg-white">
       <div className="hero-content flex-col lg:flex-row-reverse">
         <img
           src="https://uceou.edu/assets/images/principal.jpg"
