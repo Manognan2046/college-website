@@ -32,21 +32,48 @@ export function Navbar({ children }: { children: React.ReactNode }) {
   );
 }
 
-export function NavbarMenu({ label, children }: { label: string, children: React.ReactNode }) {
+export function NavbarMenu({
+  label,
+  children,
+}: {
+  label: string;
+  children: React.ReactNode;
+}) {
+  const [isOpen, setIsOpen] = React.useState(false);
+
   return (
     <Menu as="div" className="relative">
-      <MenuButton className="flex items-center text-white hover:bg-white/10 px-3 py-2 transition-colors">
-        {label}
-        <ChevronDownIcon className="ml-1 h-4 w-4" aria-hidden="true" />
-      </MenuButton>
-      <MenuItems className="absolute right-0 top-full mt-2 min-w-[200px] bg-black/90 p-2 shadow-lg border border-white/10">
-        {children}
-      </MenuItems>
+      {({ open }) => (
+        <>
+          <MenuButton
+            className="flex items-center text-white hover:bg-white/10 px-3 py-2 transition-colors"
+            onMouseEnter={() => setIsOpen(true)}
+            onMouseLeave={() => setIsOpen(false)}
+          >
+            {label}
+            <ChevronDownIcon className="ml-1 h-4 w-4" aria-hidden="true" />
+          </MenuButton>
+          <MenuItems
+            className="absolute right-0 top-full mt-2 min-w-[200px] bg-black/90 p-2 shadow-lg border border-white/10"
+            onMouseEnter={() => setIsOpen(true)}
+            onMouseLeave={() => setIsOpen(false)}
+            static={isOpen}
+          >
+            {children}
+          </MenuItems>
+        </>
+      )}
     </Menu>
   );
 }
 
-export function NavbarItem({ href, children }: { href: string; children: React.ReactNode }) {
+export function NavbarItem({
+  href,
+  children,
+}: {
+  href: string;
+  children: React.ReactNode;
+}) {
   return (
     <MenuItem>
       {({ focus }) => (

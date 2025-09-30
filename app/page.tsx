@@ -26,14 +26,11 @@ export default function Home() {
             </NavbarMenu>
 
             <NavbarMenu label="Academics">
-              <NavbarItem href="/programs/ug">Departments</NavbarItem>
-              <NavbarItem href="/programs/pg">Graduate</NavbarItem>
-              <NavbarItem href="/programs/phd">PhD</NavbarItem>
+              <NavbarItem href="/academics/departments">Departments</NavbarItem>
             </NavbarMenu>
 
             <NavbarMenu label="Centers">
-              <NavbarItem href="/programs/ug">Undergraduate</NavbarItem>
-              <NavbarItem href="/programs/pg">Graduate</NavbarItem>
+              <NavbarItem href="/programs/ug">...</NavbarItem>
             </NavbarMenu>
 
             <NavbarLink href="/">Placements</NavbarLink>
@@ -41,8 +38,7 @@ export default function Home() {
             <NavbarLink href="/">Examination Cell</NavbarLink>
 
             <NavbarMenu label="Facilities">
-              <NavbarItem href="/programs/ug">Undergraduate</NavbarItem>
-              <NavbarItem href="/programs/pg">Graduate</NavbarItem>
+              <NavbarItem href="/programs/ug">...</NavbarItem>
             </NavbarMenu>
           </Navbar>
         </div>
