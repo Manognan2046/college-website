@@ -10,7 +10,7 @@ import {
   CarouselSlide,
 } from "@/components/carouselComponents";
 
-export default function HomeNavbar() {
+export default function HomeHeader() {
   return (
     <div className="relative w-full h-[56.25vw] max-h-screen overflow-hidden">
       <CarouselPlay>
