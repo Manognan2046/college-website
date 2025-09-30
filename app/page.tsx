@@ -33,7 +33,9 @@ export default function Home() {
               <NavbarItem href="/programs/ug">...</NavbarItem>
             </NavbarMenu>
 
-            <NavbarLink href="/">Placements</NavbarLink>
+            <NavbarLink href="https://www.ouceplacements.com/">
+              Placements
+            </NavbarLink>
 
             <NavbarLink href="/">Examination Cell</NavbarLink>
 

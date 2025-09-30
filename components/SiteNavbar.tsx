@@ -16,10 +16,12 @@ export function Navbar({ children }: { children: React.ReactNode }) {
             <Image
               src="/logo.jpg"
               alt="College Logo"
-              width={120}
-              height={40}
+              width={240}
+              height={80}
               priority
-              className="h-20 w-auto"
+              quality={100}
+              unoptimized={false}
+              className="h-20 w-auto object-contain"
             />
           </Link>
         </div>
@@ -40,23 +42,36 @@ export function NavbarMenu({
   children: React.ReactNode;
 }) {
   const [isOpen, setIsOpen] = React.useState(false);
+  const timeoutRef = React.useRef<NodeJS.Timeout | null>(null);
+
+  const handleMouseEnter = () => {
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+    setIsOpen(true);
+  };
+
+  const handleMouseLeave = () => {
+    timeoutRef.current = setTimeout(() => {
+      setIsOpen(false);
+    }, 100);
+  };
 
   return (
-    <Menu as="div" className="relative">
+    <Menu
+      as="div"
+      className="relative"
+      onMouseEnter={handleMouseEnter}
+      onMouseLeave={handleMouseLeave}
+    >
       {({ open }) => (
         <>
-          <MenuButton
-            className="flex items-center text-white hover:bg-white/10 px-3 py-2 transition-colors"
-            onMouseEnter={() => setIsOpen(true)}
-            onMouseLeave={() => setIsOpen(false)}
-          >
+          <MenuButton className="flex items-center text-white hover:bg-white/10 px-3 py-2 transition-colors">
             {label}
             <ChevronDownIcon className="ml-1 h-4 w-4" aria-hidden="true" />
           </MenuButton>
           <MenuItems
-            className="absolute right-0 top-full mt-2 min-w-[200px] bg-black/90 p-2 shadow-lg border border-white/10"
-            onMouseEnter={() => setIsOpen(true)}
-            onMouseLeave={() => setIsOpen(false)}
+            className="absolute right-0 top-full min-w-[200px] bg-black/90 p-2 shadow-lg border border-white/10"
             static={isOpen}
           >
             {children}
