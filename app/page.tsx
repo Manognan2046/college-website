@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { SiteNavbar } from "@/components/SiteNavbar";
+import {Navbar, NavbarItem, NavbarLink, NavbarMenu } from "@/components/SiteNavbar";
 import WhyChoseUs from "@/app/about/WhyChoseUs";
 import AboutUs from "./about/about-us";
 
@@ -15,13 +15,38 @@ export default function Home() {
           className="object-cover object-center"
         />
         <div className="absolute top-0 left-0 w-full z-20">
-          <SiteNavbar />
+          <Navbar>
+            <NavbarLink href="/">Home</NavbarLink>
+
+            <NavbarMenu label="About">
+              <NavbarItem href="#about-us">About Us</NavbarItem>
+              <NavbarItem href="/about/team">Team</NavbarItem>
+              <NavbarItem href="/about/history">History</NavbarItem>
+              <NavbarItem href="/about/campus">Campus</NavbarItem>
+            </NavbarMenu>
+
+            <NavbarMenu label="Academics">
+              <NavbarItem href="/academics/departments">Departments</NavbarItem>
+            </NavbarMenu>
+
+            <NavbarMenu label="Centers">
+              <NavbarItem href="/programs/ug">...</NavbarItem>
+            </NavbarMenu>
+
+            <NavbarLink href="https://www.ouceplacements.com/">
+              Placements
+            </NavbarLink>
+
+            <NavbarLink href="/">Examination Cell</NavbarLink>
+
+            <NavbarMenu label="Facilities">
+              <NavbarItem href="/programs/ug">...</NavbarItem>
+            </NavbarMenu>
+          </Navbar>
         </div>
       </div>
 
-      {/* Additional Content Section */}
-      {/**/}
-      <WhyChoseUs/>
+      <WhyChoseUs />
       <AboutUs />
     </div>
   );
