@@ -1,8 +1,16 @@
 import React from 'react'
 
 const departmentId = ({params}:{params : string}) => {
+  const depId = params.departmentId;
   return (
-    <div>This is departmentId :- {params.departmentId}</div>
+    <div>
+      <h1 className='bg-blue-300 py-10 px-2 font-bold text-5xl select-none font-mono border-accent text-center'>{depId}</h1>
+      
+      <div className='font-mono mx-10'>
+        <h3 className='text-3xl font-bold'>Details about {depId}</h3>
+        <p className='text-2xl'>fetching from the database about {depId}</p>
+      </div>
+    </div>
   )
 }
 
