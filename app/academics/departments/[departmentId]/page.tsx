@@ -1,6 +1,14 @@
 import React from 'react'
+import dbConnect from '@/lib/dbConnect';
 
-const departmentId = ({params}:{params : string}) => {
+const departmentId = async ({params}:{params : string}) => {
+
+  const connect = await dbConnect()
+
+  if(connect){
+    console.log('DataBase connected successfully!!!')
+  }
+
   const depId = params.departmentId;
   return (
     <div>
