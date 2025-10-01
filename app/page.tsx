@@ -1,11 +1,13 @@
 import WhyChoseUs from "@/app/about/WhyChoseUs";
 import AboutUs from "./about/about-us";
 import HomeHeader from "./homeComponents/HomeHeader";
+import Numbers from "./homeComponents/Numbers";
 
 export default function Home() {
   return (
     <div className="flex flex-col w-full min-h-screen">
-      <HomeHeader/>
+      <HomeHeader />
+      <Numbers />
       <WhyChoseUs />
       <AboutUs />
     </div>

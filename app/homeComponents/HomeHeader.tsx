@@ -9,7 +9,7 @@ import {
   CarouselPlay,
   CarouselContainer,
   CarouselSlide,
-} from "@/components/carouselComponents";
+} from "@/components/carouselImgComponents";
 
 export default function HomeHeader() {
   return (
