@@ -5,6 +5,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";
 import {
+  Accordion,
+  AccordionItem,
+  AccordionTrigger,
+  AccordionContent,
+} from "@/components/ui/accordion";
+import {
   ChevronDownIcon,
   Bars3Icon,
   XMarkIcon,
@@ -16,7 +22,6 @@ export function Navbar({ children }: { children: React.ReactNode }) {
 
   return (
     <header className="sticky top-0 z-50 w-full border-0 bg-gradient-to-b from-black/80 to-transparent">
-      {/* Logo */}
       <div className="screen flex h-20 xl:h-30 items-center justify-between px-2 xl:px-4">
         <div className="flex items-center">
           <Link href="/" className="mr-2 xl:mr-6 flex items-center space-x-2">
@@ -33,7 +38,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
           </Link>
         </div>
 
-        {/* Desktop Navigation */}
+        {/* Desktop */}
         <div className="hidden xl:flex flex-col items-end flex-1 space-x-6 relative">
           <Image
             src="/logo/naac-nba.jpg"
@@ -48,7 +53,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
           <nav className="flex items-center space-x-6">{children}</nav>
         </div>
 
-        {/* Mobile Menu Button */}
+        {/* Mobile Button */}
         <div className="xl:hidden">
           <button
             onClick={() => setIsMobileMenuOpen(true)}
@@ -60,7 +65,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         </div>
       </div>
 
-      {/* Mobile Navigation Menu */}
+      {/* Mobile Navigation */}
       <div
         className={clsx(
           "xl:hidden fixed inset-0 z-50 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300",
@@ -77,12 +82,59 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         >
           <XMarkIcon className="h-5 w-5 xl:h-6 xl:w-6" />
         </button>
-        <nav className="flex flex-col py-12 xl:py-16 space-y-1 xl:space-y-2 h-full justify-start">
-          {React.Children.map(children, (child, index) => (
-            <div key={index} onClick={() => setIsMobileMenuOpen(false)}>
-              {child}
-            </div>
-          ))}
+        <nav className="flex flex-col px-4 md:px-10 py-12 xl:py-16 h-full justify-start overflow-y-auto">
+          <Accordion type="single" collapsible className="w-full">
+            {React.Children.map(children, (child, index) => {
+              if (
+                React.isValidElement(child) &&
+                ((child.type as any).displayName === "NavbarMenu" ||
+                  (child.type as any).name === "NavbarMenu")
+              ) {
+                const menu = child as React.ReactElement<any>;
+                const label = menu.props.label;
+                const items = React.Children.toArray(
+                  menu.props.children
+                ).filter(Boolean);
+                return (
+                  <AccordionItem key={index} value={`item-${index}`}>
+                    <AccordionTrigger>{label}</AccordionTrigger>
+                    <AccordionContent>
+                      {items.map((c: any, idx: number) => {
+                        if (React.isValidElement(c)) {
+                          const href =
+                            (c.props as any)?.href ||
+                            (c.props as any)?.to ||
+                            "#";
+                          const text = (c.props as any)?.children;
+                          return (
+                            <Link
+                              key={idx}
+                              href={href}
+                              onClick={() => setIsMobileMenuOpen(false)}
+                              className="block w-full py-2 px-2 text-sm text-gray-300 hover:text-white hover:bg-white/10 rounded-sm transition-colors"
+                            >
+                              {text}
+                            </Link>
+                          );
+                        }
+                        return null;
+                      })}
+                    </AccordionContent>
+                  </AccordionItem>
+                );
+              }
+              // Plain link (NavbarLink)
+              return (
+                <div
+                  key={index}
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  className="border-b border-white/10"
+                >
+                  {child}
+                </div>
+              );
+            })}
+          </Accordion>
         </nav>
       </div>
     </header>
@@ -118,6 +170,7 @@ export function NavbarMenu({
     setIsOpen(!isOpen);
   };
 
+  // Desktop dropdown only (mobile handled by Accordion wrapper)
   return (
     <Menu as="div" className="relative">
       {({ open }) => (
@@ -141,7 +194,6 @@ export function NavbarMenu({
             className={clsx(
               "pt-0 absolute min-w-[200px] max-w-[280px] bg-black/90 p-2 shadow-lg border-b border-white/20",
               "transition-all duration-300 ease-in-out transform origin-top",
-              // Dynamic position
               position === "left" ? "left-0 top-full" : "right-0 top-full",
               isOpen || open
                 ? "opacity-100 translate-y-0 scale-100"
@@ -158,6 +210,8 @@ export function NavbarMenu({
     </Menu>
   );
 }
+
+NavbarMenu.displayName = "NavbarMenu";
 
 export function NavbarItem({
   href,
