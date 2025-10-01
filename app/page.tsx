@@ -1,6 +1,6 @@
 import WhyChoseUs from "@/app/about/WhyChoseUs";
 import AboutUs from "./about/about-us";
-import HomeHeader from "./HomeHeader";
+import HomeHeader from "./homeComponents/HomeHeader";
 
 export default function Home() {
   return (
