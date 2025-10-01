@@ -4,10 +4,13 @@ const AboutUs = () => {
   return (
     <div className="hero min-h-screen bg-white">
       <div className="hero-content flex-col lg:flex-row-reverse">
-        <img
-          src="https://uceou.edu/assets/images/principal.jpg"
-          className="max-w-sm rounded-lg  hover:scale-110 hover:shadow-4xl transition-all duration-300 ease-in-out"
-        />
+        <div className='container hover:scale-110 cursor-pointer select-none hover:text-blue-300 hover:shadow-4xl transition-all duration-300 ease-in-out'>
+          <img
+            src="https://uceou.edu/assets/images/principal.jpg"
+            className="max-w-sm rounded-lg mx-auto"
+          />
+          <p className='text-center text-2xl'><strong>Principal</strong><br/>Professor, Department of Electronics and Comm. Engg., UCE, OU</p>
+        </div>
         <div>
           <h1 className="text-5xl font-bold">About Us</h1>
           <p className="py-6">
