@@ -1,51 +1,29 @@
-import mongoose from 'mongoose';
+import departmentId from '@/app/academics/departments/[departmentId]/page'
+import {MongoClient} from 'mongodb'
 
-const MONGODB_URI = process.env.MONGODB_URI;
+const MONGODB_URI = process.env.MONGODB_URI
 
-if (!MONGODB_URI) {
-  throw new Error(
-    'Please define the MONGODB_URI environment variable inside .env.local'
-  );
+if(!MONGODB_URI){
+  throw new Error('MONGODB URI NOT FOUND')
 }
 
-/**
- * Global is used here to maintain a cached connection across hot reloads
- * in development. This prevents connections from growing exponentially
- * during API Route usage.
- */
-let cached = global.mongoose;
+const client = new MongoClient(MONGODB_URI)
 
-if (!cached) {
-  cached = global.mongoose = { conn: null, promise: null };
+async function getDb(dbName:string) {
+  try{
+      const connection = await client.connect()
+      return connection.db(dbName)
+  }catch(err){
+      console.log('Data base connection failed')
+  }
 }
 
-async function dbConnect() {
-  if (cached.conn) {
-    // If we have a connection, return it
-    return cached.conn;
+export default async function getCollection(collectionName:string) {
+  try{
+    const mydb = await getDb('College-Website')
+    if(mydb){return mydb.collection(collectionName)}
+    return null;
+  }catch(err){
+    console.log('Error in fetching collections')
   }
-
-  if (!cached.promise) {
-    // If there's no promise, create a new one
-    const opts = {
-      bufferCommands: false,
-    };
-
-    cached.promise = mongoose.connect(MONGODB_URI, opts).then((mongoose) => {
-      return mongoose;
-    });
-  }
-  
-  try {
-    // Await the promise and cache the connection
-    cached.conn = await cached.promise;
-  } catch (e) {
-    // If the connection fails, reset the promise
-    cached.promise = null;
-    throw e;
-  }
-
-  return cached.conn;
 }
-
-export default dbConnect;
