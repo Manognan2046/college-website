@@ -4,6 +4,7 @@ import HomeHeader from "./homeComponents/HomeHeader";
 import Numbers from "./homeComponents/Numbers";
 import InstituteOverview from "./homeComponents/InstituteOverview";
 
+
 export default function Home() {
   return (
     <div className="flex flex-col w-full min-h-screen">
