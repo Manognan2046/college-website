@@ -17,6 +17,11 @@ import {
 } from "@heroicons/react/20/solid";
 import clsx from "clsx";
 
+
+
+{/*Image Imports */}
+import nacc from '@/public/logo/nacc-nba.png'
+
 export function Navbar({ children }: { children: React.ReactNode }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
 
@@ -41,7 +46,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         {/* Desktop */}
         <div className="hidden xl:flex flex-col items-end flex-1 space-x-6 relative">
           <Image
-            src="/logo/naac-nba.jpg"
+            src={nacc}
             alt="College Logo"
             width={320}
             height={120}
