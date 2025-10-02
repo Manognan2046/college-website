@@ -1,15 +1,24 @@
 import React from 'react'
+import Image from 'next/image'
+import library from '@/app/assets/library.png'
+import collegeBanner from '@/app/assets/college-banner.jpg'
+import lushGreenCampus from '@/app/assets/lushGreenCampus.png'
+import placements from '@/app/assets/placements.jpg'
+import alumni from '@/app/assets/alumni.png'
+import studentClubs from '@/app/assets/StudentClubs.png'
+import eventsAndFests from '@/app/assets/eventsAndFests.jpg'
 
 const InstituteOverview = () => {
   return (
-    <div id='institute-overview' className='container grid grid-cols-1 grid-rows-3 space-x-3 space-y-2 mx-auto my-auto md:grid-cols-3 min-h-screen'>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-25 overflow-hidden InstituteHover ease-in-out'><h1>Lust Green Campus</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-25 overflow-hidden InstituteHover ease-in-out'><h1>Library</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-25 overflow-hidden InstituteHover ease-in-out'><h1>Infratructure</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl my-auto py-25 col-span-3 overflow-hidden InstituteHover'><h1>Osmania University</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-19 InstituteHover ease-in-out'><h1>Organized Student Body</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-25 overflow-hidden InstituteHover ease-in-out'><h1>Hostels</h1></div>
-        <div className='bg-blue-200 text-center text-5xl rounded-2xl  my-auto py-25 overflow-hidden InstituteHover ease-in-out'><h1>Placements</h1></div>
+    <div id='institute-overview' className='container grid grid-cols-1 grid-rows-8 space-x-3 space-y-2 mx-auto my-10 md:grid-cols-3 md:grid-rows-4 min-h-screen border-2 p-6'>
+        <div className='col-span-1 md:col-span-3 text-4xl text-accent-content underline-offset-2'><h1 className='text-center'>Institute Overview</h1></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={lushGreenCampus} alt='Lush Green Campus' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={library} alt='Library' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={placements} alt='Placements' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='md:col-span-3 overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={collegeBanner} alt='College Banner' className='ease-in-out hover:scale-108 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={alumni} alt='Alumni' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={studentClubs} alt='Student Clubs' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
+        <div className='overflow-hidden border-5 rounded-2xl border-blue-300 relative'><Image fill src={eventsAndFests} alt='Events And Fests' className='ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer'></Image></div>
     </div>
   )
 }
