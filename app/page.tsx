@@ -2,6 +2,7 @@ import WhyChoseUs from "@/app/about/WhyChoseUs";
 import AboutUs from "./about/about-us";
 import HomeHeader from "./homeComponents/HomeHeader";
 import Numbers from "./homeComponents/Numbers";
+import InstituteOverview from "./homeComponents/InstituteOverview";
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <Numbers />
       <WhyChoseUs />
       <AboutUs />
+      <InstituteOverview/>
     </div>
   );
 }

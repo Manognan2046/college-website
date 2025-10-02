@@ -2,7 +2,7 @@ import React from 'react'
 
 const AboutUs = () => {
   return (
-    <div className="hero min-h-screen bg-white">
+    <div id='about-us' className="mx-auto py-20 px-5 min-h-screen bg-white border-5">
       <div className="hero-content flex-col lg:flex-row-reverse">
         <div className='container hover:scale-110 cursor-pointer select-none hover:text-blue-300 hover:shadow-4xl transition-all duration-300 ease-in-out'>
           <img

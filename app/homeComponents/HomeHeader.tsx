@@ -25,8 +25,8 @@ export default function HomeHeader() {
       <div className="absolute top-0 left-0 w-full z-20">
         <Navbar>
             <NavbarMenu label="Home" position="left">
-            <NavbarItem href="/">About Us</NavbarItem>
-            <NavbarItem href="/about/institute-overview">Institute Overview</NavbarItem>
+            <NavbarItem href="#about-us">About Us</NavbarItem>
+            <NavbarItem href="#institute-overview">Institute Overview</NavbarItem>
             <NavbarItem href="/about/education">Education at UCEOU</NavbarItem>
             </NavbarMenu>
 

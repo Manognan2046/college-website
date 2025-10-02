@@ -110,4 +110,11 @@
   html {
     scroll-behavior: smooth;
   }
+  .InstituteHover:hover{
+    overflow: hidden;
+    transform: scale(1.1);
+    transition: all;
+    cursor: pointer;
+    transition-duration: 300ms;
+  }
 }
