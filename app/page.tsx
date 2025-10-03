@@ -3,6 +3,7 @@ import AboutUs from "./about/about-us";
 import HomeHeader from "./homeComponents/HomeHeader";
 import Numbers from "./homeComponents/Numbers";
 import InstituteOverview from "./homeComponents/InstituteOverview";
+import UpdatesContainer from "./homeComponents/UpdatesContainer";
 
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <WhyChoseUs />
       <AboutUs />
       <InstituteOverview/>
+      <UpdatesContainer/>
     </div>
   );
 }
