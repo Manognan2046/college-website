@@ -4,7 +4,7 @@ import Link from 'next/link'
 
 const departments = () => {
   return (
-    <div>
+    <div className='min-h-screen'>
       <h1 className='bg-blue-300 py-10 px-2 font-bold text-5xl select-none font-mono border-accent text-center'>
         Departments
       </h1>
