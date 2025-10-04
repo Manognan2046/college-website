@@ -31,14 +31,14 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         <div className="flex items-center">
           <Link href="/" className="mr-2 xl:mr-6 flex items-center space-x-2">
             <Image
-              src="/logo/logo.jpg"
+              src="/logo/logo-2.png"
               alt="College Logo"
-              width={320}
+              width={200}
               height={120}
               priority
               quality={100}
               unoptimized={false}
-              className="w-auto xl:w-100 h-auto object-contain"
+              className="w-200 xl:w-100 h-20 object-contain"
             />
           </Link>
         </div>

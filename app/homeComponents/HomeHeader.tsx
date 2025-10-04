@@ -11,9 +11,11 @@ import {
   CarouselSlide,
 } from "@/components/carouselImgComponents";
 
+import ScrollFadeIn from "../animations/ScrollFadeIn";
+
 export default function HomeHeader() {
   return (
-    <div className="relative w-full h-[56.25vw] max-h-screen overflow-hidden">
+    <ScrollFadeIn><div className="relative w-full h-[56.25vw] max-h-screen overflow-hidden">
       <CarouselPlay>
         <CarouselContainer>
           <CarouselSlide alt="Slide 1" src="/college/slide1.jpg" />
@@ -86,6 +88,6 @@ export default function HomeHeader() {
             </NavbarMenu>
         </Navbar>
       </div>
-    </div>
+    </div></ScrollFadeIn>
   );
 }

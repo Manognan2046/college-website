@@ -1,7 +1,8 @@
+import ScrollFadeIn from "../animations/ScrollFadeIn";
 export default function Numbers() {
     return (
-      <div className="w-screen bg-blue-300 flex flex-col items-center justify-center py-10">
-        <h2 className="text-4xl font-bold">
+      <ScrollFadeIn><div className="w-screen bg-blue-300 flex flex-col items-center justify-center py-10">
+        <h2 className="text-3xl font-bold mx-2">
           Where academia thrives with synergy between fundamental and applied
           research.
         </h2>
@@ -19,6 +20,6 @@ export default function Numbers() {
             <span className="text-md">Certified Instructors</span>
           </div>
         </div>
-      </div>
+      </div></ScrollFadeIn>
     );
 }
