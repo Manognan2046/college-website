@@ -3,13 +3,16 @@
 import * as React from "react";
 import Link from "next/link";
 import Image from "next/image";
+
 import { Menu, MenuButton, MenuItem, MenuItems } from "@headlessui/react";
+
 import {
   Accordion,
   AccordionItem,
   AccordionTrigger,
   AccordionContent,
 } from "@/components/ui/accordion";
+
 import {
   ChevronDownIcon,
   Bars3Icon,
@@ -17,19 +20,41 @@ import {
 } from "@heroicons/react/20/solid";
 import clsx from "clsx";
 
+import nacc from "@/public/logo/nacc-nba.png";
 
+type NavbarItemData = {
+  label: string;
+  href: string;
+};
 
-{/*Image Imports */}
-import nacc from '@/public/logo/nacc-nba.png'
+export type NavbarMenuData = {
+  label: string;
+  position?: "left" | "right";
+  items: NavbarItemData[];
+};
 
-export function Navbar({ children }: { children: React.ReactNode }) {
+export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false);
 
+  const leftMenus = React.useMemo(
+    () => menus.filter((menu) => menu.position === "left"),
+    [menus]
+  );
+
+  const rightMenus = React.useMemo(
+    () => menus.filter((menu) => menu.position !== "left"),
+    [menus]
+  );
+
+  const handleMobileLinkClick = React.useCallback(() => {
+    setIsMobileMenuOpen(false);
+  }, []);
+
   return (
-    <header className="sticky top-0 z-50 w-full border-0 bg-gradient-to-b from-black/80 to-transparent">
-      <div className="screen flex h-20 xl:h-30 items-center justify-between px-2 xl:px-4">
+    <>
+      <div className="screen flex h-20 items-center justify-between px-2 xl:h-30 xl:px-4">
         <div className="flex items-center">
-          <Link href="/" className="mr-2 xl:mr-6 flex items-center space-x-2">
+          <Link href="/" className="mr-2  flex items-center space-x-2 xl:mr-6">
             <Image
               src="/logo/logo.jpg"
               alt="College Logo"
@@ -44,7 +69,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         </div>
 
         {/* Desktop */}
-        <div className="hidden xl:flex flex-col items-end flex-1 space-x-6 relative">
+        <div className="hidden  flex-col items-end flex-1 space-x-6 relative xl:flex">
           <Image
             src={nacc}
             alt="College Logo"
@@ -55,10 +80,31 @@ export function Navbar({ children }: { children: React.ReactNode }) {
             unoptimized={false}
             className="w-auto xl:w-40 h-auto object-contain"
           />
-          <nav className="flex items-center space-x-6">{children}</nav>
+          <nav className="flex w-full items-center justify-end space-x-6">
+            <div className="flex items-center space-x-6">
+              {leftMenus.map((menu) => (
+                <NavbarMenu
+                  key={`desktop-left-${menu.label}`}
+                  label={menu.label}
+                  position="left"
+                  items={menu.items}
+                />
+              ))}
+            </div>
+            <div className="flex items-center space-x-6">
+              {rightMenus.map((menu) => (
+                <NavbarMenu
+                  key={`desktop-right-${menu.label}`}
+                  label={menu.label}
+                  position="right"
+                  items={menu.items}
+                />
+              ))}
+            </div>
+          </nav>
         </div>
 
-        {/* Mobile Button */}
+        {/* Mobile hamburger */}
         <div className="xl:hidden">
           <button
             onClick={() => setIsMobileMenuOpen(true)}
@@ -70,7 +116,7 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         </div>
       </div>
 
-      {/* Mobile Navigation */}
+      {/* Mobile Navigation page */}
       <div
         className={clsx(
           "xl:hidden fixed inset-0 z-50 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300",
@@ -87,73 +133,48 @@ export function Navbar({ children }: { children: React.ReactNode }) {
         >
           <XMarkIcon className="h-5 w-5 xl:h-6 xl:w-6" />
         </button>
+
         <nav className="flex flex-col px-4 md:px-10 py-12 xl:py-16 h-full justify-start overflow-y-auto">
-          <Accordion type="single" collapsible className="w-full">
-            {React.Children.map(children, (child, index) => {
-              if (
-                React.isValidElement(child) &&
-                ((child.type as any).displayName === "NavbarMenu" ||
-                  (child.type as any).name === "NavbarMenu")
-              ) {
-                const menu = child as React.ReactElement<any>;
-                const label = menu.props.label;
-                const items = React.Children.toArray(
-                  menu.props.children
-                ).filter(Boolean);
-                return (
-                  <AccordionItem key={index} value={`item-${index}`}>
-                    <AccordionTrigger>{label}</AccordionTrigger>
-                    <AccordionContent>
-                      {items.map((c: any, idx: number) => {
-                        if (React.isValidElement(c)) {
-                          const href =
-                            (c.props as any)?.href ||
-                            (c.props as any)?.to ||
-                            "#";
-                          const text = (c.props as any)?.children;
-                          return (
-                            <Link
-                              key={idx}
-                              href={href}
-                              onClick={() => setIsMobileMenuOpen(false)}
-                              className="block w-full py-2 px-2 text-sm text-gray-300 hover:text-white hover:bg-white/10 rounded-sm transition-colors"
-                            >
-                              {text}
-                            </Link>
-                          );
-                        }
-                        return null;
-                      })}
-                    </AccordionContent>
-                  </AccordionItem>
-                );
-              }
-              // Plain link (NavbarLink)
-              return (
-                <div
-                  key={index}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="border-b border-white/10"
-                >
-                  {child}
-                </div>
-              );
-            })}
+          <Accordion type="single" collapsible className="space-y-3">
+            {menus.map((menu, menuIndex) => (
+              <AccordionItem
+                key={`mobile-${menu.label}`}
+                value={`menu-${menuIndex}`}
+              >
+                <AccordionTrigger className="text-left text-lg font-semibold text-white">
+                  {menu.label}
+                </AccordionTrigger>
+                <AccordionContent className="pt-2">
+                  <div className="flex flex-col space-y-2">
+                    {menu.items.map((item) => (
+                      <Link
+                        key={`${menu.label}-${item.href}`}
+                        href={item.href}
+                        className="text-sm text-gray-300 hover:text-white transition-colors duration-200"
+                        onClick={handleMobileLinkClick}
+                      >
+                        {item.label}
+                      </Link>
+                    ))}
+                  </div>
+                </AccordionContent>
+              </AccordionItem>
+            ))}
           </Accordion>
         </nav>
       </div>
-    </header>
+    </>
   );
 }
 
 export function NavbarMenu({
   label,
-  children,
   position = "right",
+  items,
 }: {
   label: string;
-  children: React.ReactNode;
   position?: "left" | "right";
+  items: NavbarItemData[];
 }) {
   const [isOpen, setIsOpen] = React.useState(false);
   const timeoutRef = React.useRef<NodeJS.Timeout | null>(null);
@@ -208,7 +229,13 @@ export function NavbarMenu({
             onMouseEnter={handleMouseEnter}
             onMouseLeave={handleMouseLeave}
           >
-            {children}
+            {items.map((item) => (
+              <NavbarItem
+                key={`${label}-${item.href}`}
+                href={item.href}
+                label={item.label}
+              />
+            ))}
           </MenuItems>
         </>
       )}
@@ -218,13 +245,7 @@ export function NavbarMenu({
 
 NavbarMenu.displayName = "NavbarMenu";
 
-export function NavbarItem({
-  href,
-  children,
-}: {
-  href: string;
-  children: React.ReactNode;
-}) {
+export function NavbarItem({ href, label }: { href: string; label?: string }) {
   return (
     <MenuItem>
       {({ focus }) => (
@@ -237,7 +258,7 @@ export function NavbarItem({
               : "text-gray-300 hover:text-white hover:bg-white/5 hover:transform hover:translate-x-1"
           )}
         >
-          {children}
+          {label}
         </Link>
       )}
     </MenuItem>

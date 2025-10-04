@@ -1,7 +1,7 @@
 export default function Numbers() {
     return (
-      <div className="w-screen bg-blue-300 flex flex-col items-center justify-center py-10">
-        <h2 className="text-4xl font-bold">
+      <div className="w-screen bg-blue-300 flex flex-col items-center justify-center py-10 px-7">
+        <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold">
           Where academia thrives with synergy between fundamental and applied
           research.
         </h2>
