@@ -42,6 +42,18 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+
+  /*My Animations*/
+  --animate-fadein: fadein 1s ease-out forwards;
+
+  @keyframes fadein{
+    0%{
+      opacity: 0;
+    }
+    100%{
+      opacity: 100;
+    }
+  }
 }
 
 :root {
@@ -122,20 +134,23 @@
     padding:5px;
     font-size: x-large;
     border:black;
-    border-style: solid;
+    border-style: inherit;
     margin-top: 2px;
     margin-bottom: 2px;
     margin-left:1px;
     margin-right:1px;
     border-color: black;
-    border-radius: var(--radius);
+    border-radius: var(--primary-foreground);
     transition: all;
-    transition-duration: 500ms;
+    transition-duration: 300ms;
     transition-timing-function: ease-in-out;
   }
   .ListItem:hover{
     cursor: pointer;
     background-color: orange;
     color: white;
+    --tw-translate-y: calc(var(--spacing) * -2) /* 0.5rem = 8px */;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
   }
 }

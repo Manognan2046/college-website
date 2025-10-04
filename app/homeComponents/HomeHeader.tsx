@@ -18,6 +18,6 @@ export default function HomeHeader() {
           <TotalNavbar />
         </header>
       </div>
-    </div>
+    </div></ScrollFadeIn>
   );
 }
