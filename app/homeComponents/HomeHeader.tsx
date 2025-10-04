@@ -1,5 +1,7 @@
 import TotalNavbar from "@/components/Navbar/TotalNavbar";
 
+import ScrollFadeIn from "../animations/ScrollFadeIn";
+
 import {
   CarouselPlay,
   CarouselSlide,
@@ -7,6 +9,7 @@ import {
 
 export default function HomeHeader() {
   return (
+    <ScrollFadeIn>
     <div className="relative w-full max-h-screen overflow-hidden">
       <CarouselPlay totalSlides={2}>
         <CarouselSlide slideNo={1} src="/college/slide1.jpg" />
@@ -18,6 +21,7 @@ export default function HomeHeader() {
           <TotalNavbar />
         </header>
       </div>
-    </div>
+      </div>
+    </ScrollFadeIn>
   );
 }
