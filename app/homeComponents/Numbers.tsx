@@ -20,6 +20,6 @@ export default function Numbers() {
             <span className="text-md">Certified Instructors</span>
           </div>
         </div>
-      </div></ScrollFadeIn>
+      </div>
     );
 }
