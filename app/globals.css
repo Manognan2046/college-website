@@ -149,5 +149,8 @@
     cursor: pointer;
     background-color: orange;
     color: white;
+    --tw-translate-y: calc(var(--spacing) * -2) /* 0.5rem = 8px */;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
   }
 }
