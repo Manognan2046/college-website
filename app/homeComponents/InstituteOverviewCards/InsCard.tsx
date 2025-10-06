@@ -40,8 +40,8 @@ const InsCard = ({ cardNo }: { cardNo: number }) => {
         return (
             <div>
                 <div id='InstituteOverviewTitleCard' className='p-10'>
-                    <h1 className='text-2xl'>Institute Overview</h1>
-                    <p className=''>Osmania University Provides a wide variety of courses</p>
+                    <h1 className='text-3xl'>Institute Overview</h1>
+                    <p className='mx-auto'>Osmania University Provides a wide variety of courses</p>
                 </div>
             </div>
         )
@@ -51,7 +51,7 @@ const InsCard = ({ cardNo }: { cardNo: number }) => {
         return (
             <div>
                 <div id='KeyAspects' className='p-10'>
-                    <h1 className='text-2xl'>Keys</h1>
+                    <h1 className='text-2xl'>Keys Aspects</h1>
                     <p className=''>Osmania University Provides a wide variety of courses</p>
                 </div>
             </div>

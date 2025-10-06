@@ -9,18 +9,19 @@ const InstituteOverview = () => {
   return (
     <div>
       {/* Mobile view of grid */}
-      <div className='md:hidden grid grid-cols-1 grid-rows-7 my-10'>
+      <div className='md:hidden grid grid-cols-1 grid-rows-3 my-10'>
         <InsCard cardNo={10}/>
         <div className='mx-auto'>
-          <InsCarousel>
+          <InsCarousel autoPlay={true} autoPlayDuration={5000}>
             {myarr.map((i)=>{
               return <InsCard key={i} cardNo={i}/>
             })}
           </InsCarousel>
         </div>
+        <InsCard cardNo={11}/>
       </div>
 
-      
+
     </div>
   )
 };
