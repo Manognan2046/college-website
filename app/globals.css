@@ -1,6 +1,7 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "daisyui";
+@plugin "tailwind-scrollbar";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -54,6 +55,7 @@
       opacity: 100;
     }
   }
+
 }
 
 :root {
