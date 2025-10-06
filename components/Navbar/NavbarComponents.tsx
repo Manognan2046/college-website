@@ -57,11 +57,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         <div className="flex items-center">
           <Link href="/" className="mr-2  flex items-center space-x-2 xl:mr-6">
             <Image
-<<<<<<< Updated upstream
-              src="/logo/logo-white.png"
-=======
               src={logo}
->>>>>>> Stashed changes
               alt="College Logo"
               width={200}
               height={120}
