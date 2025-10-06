@@ -24,7 +24,7 @@ export default function InsCarousel({children:slides , autoPlay=false , autoPlay
             <div className="absolute bottom-4 left-0 right-0">
                 <div className="flex gap-2 justify-center items-center">
                     {slides.map((_,i)=>(
-                        <button onClick={()=>setCurr(i)} className={`cursor-pointer transition-all w-3 h-3 bg-white rounded-full ${curr === i ? 'p-2':'bg-opacity-50'}`}/>
+                        <button key={i} onClick={()=>setCurr(i)} className={`cursor-pointer transition-all w-3 h-3 bg-white rounded-full ${curr === i ? 'p-2':'bg-opacity-50'}`}/>
                     ))
                     }
                 </div>

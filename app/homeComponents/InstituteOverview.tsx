@@ -4,7 +4,7 @@ import InsCarousel from "@/components/Carousel/InsCarousel";
 import InsCard from "./InstituteOverviewCards/InsCard";
 import ScrollFadeIn from "../animations/ScrollFadeIn";
 
-const myarr = [3,2,1,4,5]
+const myarr = [1,2,3,5,6,7]
 const InstituteOverview = () => {
   return (
     <div>
