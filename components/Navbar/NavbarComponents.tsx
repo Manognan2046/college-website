@@ -21,7 +21,7 @@ import {
 import clsx from "clsx";
 
 import nacc from "@/app/assets/logo/nacc-nba.png";
-import logo from "@/app/assets/logo/logo-2.png";
+import logo from "@/app/assets/logo/logo-white.png";
 
 type NavbarItemData = {
   label: string;
