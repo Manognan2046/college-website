@@ -5,8 +5,8 @@ const menuConfig: NavbarMenuData[] = [
     label: "Home",
     position: "left",
     items: [
-      { href: "#about-us", label: "About Us" },
-      { href: "#institute-overview", label: "Institute Overview" },
+      { href: "/#about-us", label: "About Us" },
+      { href: "/#institute-overview", label: "Institute Overview" },
       { href: "/about/education", label: "Education at UCEOU" },
     ],
   },
