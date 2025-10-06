@@ -20,7 +20,8 @@ import {
 } from "@heroicons/react/20/solid";
 import clsx from "clsx";
 
-import nacc from "@/public/logo/nacc-nba.png";
+import nacc from "@/app/assets/logo/nacc-nba.png";
+import logo from "@/app/assets/logo/logo-2.png";
 
 type NavbarItemData = {
   label: string;
@@ -56,7 +57,11 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         <div className="flex items-center">
           <Link href="/" className="mr-2  flex items-center space-x-2 xl:mr-6">
             <Image
+<<<<<<< Updated upstream
               src="/logo/logo-white.png"
+=======
+              src={logo}
+>>>>>>> Stashed changes
               alt="College Logo"
               width={200}
               height={120}
@@ -119,7 +124,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
       {/* Mobile Navigation page */}
       <div
         className={clsx(
-          "xl:hidden fixed inset-0 z-50 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300",
+          "xl:hidden fixed inset-0 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300",
           isMobileMenuOpen
             ? "opacity-100 pointer-events-auto translate-y-0"
             : "opacity-0 pointer-events-none -translate-y-4"
@@ -135,7 +140,11 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         </button>
 
         <nav className="flex flex-col px-4 md:px-10 py-12 xl:py-16 h-full justify-start overflow-y-auto">
-          <Accordion type="single" collapsible className="space-y-3">
+          <Accordion
+            type="single"
+            collapsible
+            className="space-y-3"
+          >
             {menus.map((menu, menuIndex) => (
               <AccordionItem
                 key={`mobile-${menu.label}`}
