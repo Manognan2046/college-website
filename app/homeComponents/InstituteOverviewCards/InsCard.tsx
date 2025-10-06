@@ -1,12 +1,12 @@
 import React from 'react'
 import Image from 'next/image'
-import library from '@/app/assets/library.png'
-import collegeBanner from '@/app/assets/college-banner.jpg'
-import lushGreenCampus from '@/app/assets/lushGreenCampus.png'
-import placements from '@/app/assets/placements.jpg'
-import alumni from '@/app/assets/alumni.png'
-import studentClubs from '@/app/assets/StudentClubs.png'
-import eventsAndFests from '@/app/assets/eventsAndFests.jpg'
+import library from '@/app/assets/college/InstituteOverview/library.png'
+import collegeBanner from '@/app/assets/college/InstituteOverview/college-banner.jpg'
+import lushGreenCampus from '@/app/assets/college/InstituteOverview/lushGreenCampus.png'
+import placements from '@/app/assets/college/InstituteOverview/placements.jpg'
+import alumni from '@/app/assets/college/InstituteOverview/alumni.png'
+import studentClubs from '@/app/assets/college/InstituteOverview/StudentClubs.png'
+import eventsAndFests from '@/app/assets/college/InstituteOverview/eventsAndFests.jpg'
 
 const InsCard = ({ cardNo }: { cardNo: number }) => {
     let mysrc = lushGreenCampus;
