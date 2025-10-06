@@ -1,0 +1,66 @@
+import React from 'react'
+import Image from 'next/image'
+import library from '@/app/assets/library.png'
+import collegeBanner from '@/app/assets/college-banner.jpg'
+import lushGreenCampus from '@/app/assets/lushGreenCampus.png'
+import placements from '@/app/assets/placements.jpg'
+import alumni from '@/app/assets/alumni.png'
+import studentClubs from '@/app/assets/StudentClubs.png'
+import eventsAndFests from '@/app/assets/eventsAndFests.jpg'
+
+const InsCard = ({ cardNo }: { cardNo: number }) => {
+    let mysrc = lushGreenCampus;
+    let myalt = "Lush Green Campus";
+    if (cardNo === 2) {
+        mysrc = library;
+        myalt = "Library"
+    }
+    if (cardNo === 3) {
+        mysrc = placements;
+        myalt = "Placements";
+    }
+    if (cardNo === 4) {
+        mysrc = collegeBanner;
+        myalt = 'College Banner';
+    }
+    if (cardNo === 5) {
+        mysrc = alumni;
+        myalt = 'Alumni Network';
+    }
+    if (cardNo === 6) {
+        mysrc = studentClubs;
+        myalt = 'Student Clubs';
+    }
+    if (cardNo === 7) {
+        mysrc = eventsAndFests;
+        myalt = 'Events and Fests';
+    }
+
+    if (cardNo === 10) {
+        return (
+            <div>
+                <div id='InstituteOverviewTitleCard' className='p-10'>
+                    <h1 className='text-2xl'>Institute Overview</h1>
+                    <p className=''>Osmania University Provides a wide variety of courses</p>
+                </div>
+            </div>
+        )
+    }
+
+    if (cardNo === 11) {
+        return (
+            <div>
+                <div id='KeyAspects' className='p-10'>
+                    <h1 className='text-2xl'>Keys</h1>
+                    <p className=''>Osmania University Provides a wide variety of courses</p>
+                </div>
+            </div>
+        )
+    }
+
+    return (
+        <Image src={mysrc} alt={myalt} className={'object-cover ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer' + 'overflow-hidden border-none rounded-2xl relative'} />      
+    )
+}
+
+export default InsCard
