@@ -56,7 +56,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         <div className="flex items-center">
           <Link href="/" className="mr-2  flex items-center space-x-2 xl:mr-6">
             <Image
-              src="/logo/logo-2.png"
+              src="/logo/logo-white.png"
               alt="College Logo"
               width={200}
               height={120}
