@@ -55,7 +55,7 @@ export default function DepartmentsCards() {
   ];
 
   return (
-    <section className="mb-14 sm:width-1xl max-w-7xl mx-auto">
+    <div className="grid-cols-3 md:grid-cols-1 justify-center p-5 pt-0">
       <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 gap-4 justify-items-center ">
         {departments.map((department, index) => (
           <Card
@@ -65,6 +65,6 @@ export default function DepartmentsCards() {
           />
         ))}
       </div>
-    </section>
+    </div>
   );
 }

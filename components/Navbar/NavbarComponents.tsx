@@ -70,7 +70,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         </div>
 
         {/* Desktop */}
-        <div className="hidden  flex-col items-end flex-1 space-x-6 relative xl:flex">
+        <div className="hidden flex-col items-end flex-1 space-x-6 relative z-40 xl:flex">
           <Image
             src={nacc}
             alt="College Logo"
@@ -120,7 +120,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
       {/* Mobile Navigation page */}
       <div
         className={clsx(
-          "xl:hidden fixed inset-0 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300",
+          "xl:hidden fixed inset-0 w-screen bg-black/95 border-t border-white/10 shadow-lg transition-all duration-300 z-50",
           isMobileMenuOpen
             ? "opacity-100 pointer-events-auto translate-y-0"
             : "opacity-0 pointer-events-none -translate-y-4"
@@ -136,11 +136,7 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
         </button>
 
         <nav className="flex flex-col px-4 md:px-10 py-12 xl:py-16 h-full justify-start overflow-y-auto">
-          <Accordion
-            type="single"
-            collapsible
-            className="space-y-3"
-          >
+          <Accordion type="single" collapsible className="space-y-3">
             {menus.map((menu, menuIndex) => (
               <AccordionItem
                 key={`mobile-${menu.label}`}
@@ -203,7 +199,7 @@ export function NavbarMenu({
 
   // Desktop dropdown only (mobile handled by Accordion wrapper)
   return (
-    <Menu as="div" className="relative">
+    <Menu as="div" className="relative z-40">
       {({ open }) => (
         <>
           <MenuButton
@@ -223,7 +219,7 @@ export function NavbarMenu({
           </MenuButton>
           <MenuItems
             className={clsx(
-              "pt-0 absolute min-w-[200px] max-w-[280px] bg-black/90 p-2 shadow-lg border-b border-white/20",
+              "pt-0 absolute z-50 min-w-[200px] max-w-[280px] bg-black/90 p-2 shadow-lg border-b border-white/20",
               "transition-all duration-300 ease-in-out transform origin-top",
               position === "left" ? "left-0 top-full" : "right-0 top-full",
               isOpen || open
