@@ -10,7 +10,7 @@ import slide1 from "@/app/assets/college/slide1.jpg";
 export default function HomeHeader() {
   return (
       <div className="relative w-full max-h-screen overflow-hidden">
-        <CarouselPlay totalSlides={1}>
+        <CarouselPlay totalSlides={1} autoplay={6000}>
           <CarouselSlide slideNo={1} src={slide1.src} />
         </CarouselPlay>
 

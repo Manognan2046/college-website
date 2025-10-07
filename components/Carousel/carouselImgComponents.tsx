@@ -80,7 +80,7 @@ export function CarouselSlide({
         "carousel-item relative w-full " + (visible ? "block" : "hidden")
       }
     >
-      <img src={src} className="w-full" />
+      <ScrollFadeIn rem={true} duration={0.1}><img src={src} className="w-full" /></ScrollFadeIn>
       <div className="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
         <button
           onClick={() => setCurrent(prevIndex)}

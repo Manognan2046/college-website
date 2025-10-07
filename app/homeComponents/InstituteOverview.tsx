@@ -9,19 +9,35 @@ const InstituteOverview = () => {
   return (
     <div>
       {/* Mobile view of grid */}
-      <div className='md:hidden grid grid-cols-1 grid-rows-3 my-10'>
-        <InsCard cardNo={10}/>
-        <div className='mx-auto'>
+      <div className='md:hidden grid grid-cols-1 w-full grid-rows-3 gap-1.5 my-10'>
+        <ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn>
+        <div className='mx-auto'><ScrollFadeIn>
           <InsCarousel autoPlay={true} autoPlayDuration={5000}>
             {myarr.map((i)=>{
               return <InsCard key={i} cardNo={i}/>
             })}
-          </InsCarousel>
+          </InsCarousel></ScrollFadeIn>
         </div>
-        <InsCard cardNo={11}/>
+        <ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn>
       </div>
 
+      {/*Medium Screen View*/}
+      <div className="hidden md:grid md:my-2 md:grid-cols-3 md:gap-2 lg:hidden">
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={1}/></ScrollFadeIn></div>
+            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn></div>
+            <ScrollFadeIn><InsCard cardNo={5}/></ScrollFadeIn>
+            <ScrollFadeIn><InsCard cardNo={6}/></ScrollFadeIn>
+            <ScrollFadeIn><InsCard cardNo={7}/></ScrollFadeIn>
+            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={2}/></ScrollFadeIn></div>
+      </div>
 
+      {/* Larger Screen View */}
+      <div className="hidden md:hidden lg:grid lg:grid-cols-4 lg:my-6 lg:gap-y-5 lg:gap-x-2">
+            <div className="my-auto"><InsCard cardNo={1}/></div>
+            <div className="col-span-2"><InsCard cardNo={10}/></div>
+            <div className="col-span-1 my-auto"><InsCard cardNo={2}/></div>
+      </div>
     </div>
   )
 };
