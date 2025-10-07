@@ -1,6 +1,6 @@
 import React from 'react'
 
-const departmentId = async ({params}:{params : string}) => {
+const departmentId = async ({ params }: { params: { departmentId: string } }) => {
 
   const depId = params.departmentId;
   return (
