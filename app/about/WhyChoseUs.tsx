@@ -9,29 +9,29 @@ const WhyChoseUs = () => {
             Why Choose Us?
           </h2></ScrollFadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <ScrollFadeIn><div className="text-center p-6 rounded-lg border myHoverColor">
-              <h3 className="text-xl font-semibold mb-4">
+            <div className="text-center p-6 rounded-lg border myHoverColor">
+              <ScrollFadeIn><h3 className="text-xl font-semibold mb-4">
                 Academic Excellence
               </h3>
               <p className="text-muted-foreground">
                 Our rigorous academic programs are designed to challenge and
                 inspire students to achieve their full potential.
-              </p>
-            </div></ScrollFadeIn>
-            <ScrollFadeIn><div className="text-center p-6 rounded-lg border myHoverColor">
-              <h3 className="text-xl font-semibold mb-4">Expert Faculty</h3>
+              </p></ScrollFadeIn>
+            </div>
+            <div className="text-center p-6 rounded-lg border myHoverColor">
+              <ScrollFadeIn><h3 className="text-xl font-semibold mb-4">Expert Faculty</h3>
               <p className="text-muted-foreground">
                 Learn from distinguished professors and industry experts who
                 bring real-world experience to the classroom.
-              </p>
-            </div></ScrollFadeIn>
-            <ScrollFadeIn><div className="text-center p-6 rounded-lg border myHoverColor">
-              <h3 className="text-xl font-semibold mb-4">Modern Facilities</h3>
+              </p></ScrollFadeIn>
+            </div>
+            <div className="text-center p-6 rounded-lg border myHoverColor">
+              <ScrollFadeIn><h3 className="text-xl font-semibold mb-4">Modern Facilities</h3>
               <p className="text-muted-foreground">
                 Study in state-of-the-art facilities with cutting-edge
                 technology and resources for optimal learning.
-              </p>
-            </div></ScrollFadeIn>
+              </p></ScrollFadeIn>
+            </div>
           </div>
         </div>
       </div>

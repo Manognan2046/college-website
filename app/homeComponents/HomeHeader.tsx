@@ -13,7 +13,7 @@ import slide2 from "@/app/assets/college/slide2.avif";
 export default function HomeHeader() {
   return (
       <div className="relative w-full max-h-screen overflow-hidden">
-        <CarouselPlay totalSlides={2}>
+        <CarouselPlay totalSlides={2} autoplay={6000}>
           <CarouselSlide slideNo={1} src={slide1.src} />
           {/* todo: change the .src to appropriate path */}
           <CarouselSlide slideNo={2} src={slide2.src} />

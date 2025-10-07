@@ -13,8 +13,8 @@ export default function InsCarousel({children:slides , autoPlay=false , autoPlay
         return ()=>clearInterval(slide)
     },[])
     return (
-        <div className="overflow-hidden relative">
-            <div className="flex transition-all ease-in-out duration-500" style={{transform:`translateX(-${curr*100}%)`}}>
+        <div className="overflow-hidden relative h-auto">
+            <div className="flex transition-all ease-in-out duration-500 w-100" style={{transform:`translateX(-${curr*100}%)`}}>
                 {slides}
             </div>
             <div className="absolute inset-0 flex items-center justify-between p-4">
