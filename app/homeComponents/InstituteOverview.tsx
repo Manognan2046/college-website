@@ -9,7 +9,7 @@ const InstituteOverview = () => {
   return (
     <div>
       {/* Mobile view of grid */}
-      <div className='md:hidden grid grid-cols-1 w-full grid-rows-3 gap-1.5 my-10'>
+      <div className='md:hidden grid grid-cols-1 w-full grid-rows-3  my-10'>
         <ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn>
         <div className='mx-auto'><ScrollFadeIn>
           <InsCarousel autoPlay={true} autoPlayDuration={5000}>
@@ -36,7 +36,7 @@ const InstituteOverview = () => {
       </div>
 
       {/* Larger Screen View */}
-      <div className="hidden md:hidden lg:grid lg:grid-cols-4 lg:my-6 lg:gap-y-5 lg:gap-x-2">
+      <div className="hidden md:hidden lg:grid lg:grid-cols-4 lg:my-6 lg:gap-y-2 lg:gap-x-2">
             <div className="my-auto"><ScrollFadeIn><InsCard cardNo={1}/></ScrollFadeIn></div>
             <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn></div>
             <div className="my-auto"><ScrollFadeIn><InsCard cardNo={3}/></ScrollFadeIn></div>
