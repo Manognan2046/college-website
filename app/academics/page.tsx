@@ -6,4 +6,6 @@ const Academics = () => {
   )
 }
 
+//force push
+
 export default Academics
