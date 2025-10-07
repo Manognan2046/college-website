@@ -6,22 +6,19 @@ type cardProps = {
 };
 
 const Card = ({ name, imageSrc }: cardProps) => (
-  <div className="relative hover:bg-blue-500">
-    <div className="group relative w-full h-64 overflow-hidden bg-white">
+  <div className="relative bg-white hover:bg-blue-500 transition duration-1000 ease-in-out">
+    <div className="group relative w-full h-64 overflow-hidden">
       <Image
         src={imageSrc}
         alt={name}
         width={256}
         height={320}
-        className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-[filter] duration-1000 ease-in-out will-change-[filter]"
+        className="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-1000 ease-in-out"
       />
     </div>
 
-    <div className="mt-2 mb-2">
-      <h3
-        className="text-md font-semibold"
-        style={{ fontFamily: "monospace" }}
-      >
+    <div className="my-2 px-2 pb-5">
+      <h3 className="text-md font-semibold" style={{ fontFamily: "monospace" }}>
         {name.toUpperCase()}
       </h3>
     </div>

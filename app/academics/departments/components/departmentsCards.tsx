@@ -1,61 +1,41 @@
 import Card from "@/components/Card";
-import aeroImage from "@/app/assets/departments/aero.jpg";
-import bioImage from "@/app/assets/departments/bio.jpg";
+import cse from "@/app/assets/departments/cse.jpg";
+import ece from "@/app/assets/departments/electronics.jpg";
+import eee from "@/app/assets/departments/electrical.jpg";
+import mech from "@/app/assets/departments/mechanical.jpg";
+import civil from "@/app/assets/departments/civil.jpg";
+import bio from "@/app/assets/departments/biomedical.jpg";
 
 export default function DepartmentsCards() {
   const departments = [
     {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
+      name: "Computer Science and Engineering",
+      imageSrc: cse,
     },
     {
-      name: "Biology",
-      imageSrc: bioImage,
+      name: "Electronics and Communication Engineering",
+      imageSrc: ece,
     },
     {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
+      name: "Electrical and Electronics Engineering",
+      imageSrc: eee,
     },
     {
-      name: "Biology",
-      imageSrc: bioImage,
+      name: "Mechanical Engineering",
+      imageSrc: mech,
     },
     {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
+      name: "Civil Engineering",
+      imageSrc: civil,
     },
     {
-      name: "Biology",
-      imageSrc: bioImage,
-    },
-    {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
-    },
-    {
-      name: "Biology",
-      imageSrc: bioImage,
-    },
-    {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
-    },
-    {
-      name: "Biology",
-      imageSrc: bioImage,
-    },
-    {
-      name: "Aerospace Engineering",
-      imageSrc: aeroImage,
-    },
-    {
-      name: "Biology",
-      imageSrc: bioImage,
-    },
+      name: "Bio-Medical Engineering",
+      imageSrc: bio,
+    }
   ];
 
   return (
-    <div className="grid-cols-3 md:grid-cols-1 justify-center p-5 pt-0">
+    <div className="grid-cols-3 md:grid-cols-1 justify-center p-5 pt-0 mt-5">
       <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 gap-4 justify-items-center ">
         {departments.map((department, index) => (
           <Card
