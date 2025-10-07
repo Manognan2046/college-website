@@ -62,7 +62,6 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
               width={200}
               height={120}
               priority
-              quality={100}
               unoptimized={false}
               className="w-200 xl:w-100 h-20 object-contain"
             />
@@ -77,7 +76,6 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
             width={320}
             height={120}
             priority
-            quality={100}
             unoptimized={false}
             className="w-auto xl:w-40 h-auto object-contain"
           />

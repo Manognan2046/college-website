@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
 
 const CarouselContext = React.createContext<{
   totalSlides: number;
