@@ -21,6 +21,12 @@ export default function Numbers() {
           />
           <NumbersCard number="5000+ Students" text="Accross all departments" />
           <NumbersCard number="100+ Courses" text="Accross all departments" />
+          <NumbersCard
+            number="200+ Faculty Members"
+            text="Certified Instructors"
+          />
+          <NumbersCard number="5000+ Students" text="Accross all departments" />
+          <NumbersCard number="100+ Courses" text="Accross all departments" />
         </NumbersCarousel>
       </div>
     </ScrollFadeIn>
