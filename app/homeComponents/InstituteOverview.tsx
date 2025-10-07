@@ -19,24 +19,33 @@ const InstituteOverview = () => {
           </InsCarousel></ScrollFadeIn>
         </div>
         <ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn>
+        <ScrollFadeIn><InsCard cardNo={12}/></ScrollFadeIn>
       </div>
 
       {/*Medium Screen View*/}
       <div className="hidden md:grid md:my-2 md:grid-cols-3 md:gap-2 lg:hidden">
-            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={1}/></ScrollFadeIn></div>
-            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn></div>
+            <div className=""><ScrollFadeIn><InsCard cardNo={1}/></ScrollFadeIn></div>
+            <div className="col-span-2 row-span-2"><ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn></div>
+            <div className=""><ScrollFadeIn><InsCard cardNo={3}/></ScrollFadeIn></div>
+            <div className="row-span-2 col-span-2"><ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn></div>
             <ScrollFadeIn><InsCard cardNo={5}/></ScrollFadeIn>
-            <ScrollFadeIn><InsCard cardNo={6}/></ScrollFadeIn>
             <ScrollFadeIn><InsCard cardNo={7}/></ScrollFadeIn>
-            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn></div>
             <div className="my-auto"><ScrollFadeIn><InsCard cardNo={2}/></ScrollFadeIn></div>
+            <div className="col-span-2 row-span-2"><ScrollFadeIn><InsCard cardNo={12}/></ScrollFadeIn></div>
+            <ScrollFadeIn><InsCard cardNo={6}/></ScrollFadeIn>
       </div>
 
       {/* Larger Screen View */}
       <div className="hidden md:hidden lg:grid lg:grid-cols-4 lg:my-6 lg:gap-y-5 lg:gap-x-2">
-            <div className="my-auto"><InsCard cardNo={1}/></div>
-            <div className="col-span-2"><InsCard cardNo={10}/></div>
-            <div className="col-span-1 my-auto"><InsCard cardNo={2}/></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={1}/></ScrollFadeIn></div>
+            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={3}/></ScrollFadeIn></div>
+            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={11}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={5}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={7}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={2}/></ScrollFadeIn></div>
+            <div className="my-auto"><ScrollFadeIn><InsCard cardNo={6}/></ScrollFadeIn></div>
+            <div className="col-span-2"><ScrollFadeIn><InsCard cardNo={12}/></ScrollFadeIn></div>
       </div>
     </div>
   )
