@@ -1,5 +1,10 @@
 import ScrollFadeIn from "../animations/ScrollFadeIn";
 
+import {
+  NumbersCarousel,
+  NumbersCard,
+} from "@/components/Carousel/NumbersCarousel";
+
 export default function Numbers() {
   return (
     <ScrollFadeIn>
@@ -8,20 +13,15 @@ export default function Numbers() {
           Where academia thrives with synergy between fundamental and applied
           research.
         </h2>
-        <div className="w-[80%] grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
-          <div className="flex flex-col items-start border-r-2 border-gray-600">
-            <span className="text-2xl font-bold">100+ Courses</span>
-            <span className="text-md">Courses Offered</span>
-          </div>
-          <div className="flex flex-col items-start border-r-2 border-gray-600">
-            <span className="text-2xl font-bold">5000+ Students</span>
-            <span className="text-md">Accross all departments</span>
-          </div>
-          <div className="flex flex-col items-start border-r-2 border-gray-600">
-            <span className="text-2xl font-bold">200+ Faculty Members</span>
-            <span className="text-md">Certified Instructors</span>
-          </div>
-        </div>
+
+        <NumbersCarousel>
+          <NumbersCard
+            number="200+ Faculty Members"
+            text="Certified Instructors"
+          />
+          <NumbersCard number="5000+ Students" text="Accross all departments" />
+          <NumbersCard number="100+ Courses" text="Accross all departments" />
+        </NumbersCarousel>
       </div>
     </ScrollFadeIn>
   );
