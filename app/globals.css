@@ -133,12 +133,11 @@
     transition-duration: 300ms;
   }
   .ListItem{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     text-align: left;
     padding:5px;
     font-size: x-large;
     border-style: thin;
     border-width: 1px;
-    border-color: var(--color-blue-400);
+    border-color: var(--color-gray-500);
   }
 }
