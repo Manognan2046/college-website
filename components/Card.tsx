@@ -6,7 +6,7 @@ type cardProps = {
 };
 
 const Card = ({ name, imageSrc }: cardProps) => (
-  <div className="relative bg-white hover:bg-blue-500 transition duration-1000 ease-in-out">
+  <div className="relative bg-white hover:bg-blue-500 transition duration-1000 ease-in-out cursor-pointer">
     <div className="group relative w-full h-64 overflow-hidden">
       <Image
         src={imageSrc}
