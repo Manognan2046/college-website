@@ -35,7 +35,7 @@ export default function DepartmentsCards() {
   ];
 
   return (
-    <div className="grid-cols-3 md:grid-cols-1 justify-center p-5 pt-0 mt-5">
+    <div className="grid-cols-3 md:grid-cols-1 justify-center p-5 pt-0 mt-5 cursor-pointer">
       <div className="grid grid-cols-1 sm:grid-cols-2  md:grid-cols-3 lg:grid-cols-4 gap-4 justify-items-center ">
         {departments.map((department, index) => (
           <Card

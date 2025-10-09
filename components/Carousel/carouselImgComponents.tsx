@@ -83,7 +83,7 @@ export function CarouselSlide({
       }
     >
       <ScrollFadeIn rem={true} duration={0.1}>
-        <img src={src} className="w-full h-screen object-cover" />
+        <img src={src} className="w-full aspect-[16/10] md:aspect-[16/7] xl:h-screen object-cover" />
       </ScrollFadeIn>
       <div className="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
         <button
