@@ -1,6 +1,6 @@
 import React from 'react'
 import logoEdited from '@/app/assets/logo-edited.png'
-import ScrollFadeIn from '../animations/ScrollFadeIn'
+import ScrollFadeIn from './animations/ScrollFadeIn'
 const MyFooter = () => {
     return (
         <ScrollFadeIn><div id='myfooter'>

@@ -1,5 +1,5 @@
 import React from 'react'
-import ScrollFadeIn from '../animations/ScrollFadeIn'
+import ScrollFadeIn from '@/app/animations/ScrollFadeIn';
 
 const AboutUs = () => {
   return (

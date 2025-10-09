@@ -2,12 +2,12 @@ import React from "react";
 import Image from "next/image";
 import InsCarousel from "@/components/Carousel/InsCarousel";
 import InsCard from "./InstituteOverviewCards/InsCard";
-import ScrollFadeIn from "../animations/ScrollFadeIn";
+import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
 
 const myarr = [1,2,3,5,6,7]
 const InstituteOverview = () => {
   return (
-    <div>
+    <div id="institute-overview">
       {/* Mobile view of grid */}
       <div className='md:hidden grid grid-cols-1 w-full grid-rows-3  my-10'>
         <ScrollFadeIn><InsCard cardNo={10}/></ScrollFadeIn>

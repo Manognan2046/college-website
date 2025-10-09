@@ -1,5 +1,5 @@
-import WhyChoseUs from "@/app/about/WhyChoseUs";
-import AboutUs from "./about/about-us";
+import WhyChoseUs from "../(other)/about/WhyChoseUs";
+import AboutUs from "../(other)/about/about-us";
 import HomeHeader from "./homeComponents/HomeHeader";
 import Numbers from "./homeComponents/Numbers";
 import InstituteOverview from "./homeComponents/InstituteOverview";
@@ -13,8 +13,8 @@ export default function Home() {
       <Numbers />
       <WhyChoseUs />
       <AboutUs />
-      <InstituteOverview/>
-      <UpdatesContainer/>
+      <InstituteOverview />
+      <UpdatesContainer />
     </div>
   );
 }

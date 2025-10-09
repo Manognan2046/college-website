@@ -1,4 +1,4 @@
-import ScrollFadeIn from "../animations/ScrollFadeIn";
+import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
 
 import {
   NumbersCarousel,
