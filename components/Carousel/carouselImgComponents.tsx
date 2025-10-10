@@ -2,7 +2,7 @@
 
 import * as React from "react";
 
-import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
+import IntersectionAnimation from "@/app/animations/IntersectionAnimation";
 
 const CarouselContext = React.createContext<{
   totalSlides: number;
@@ -82,9 +82,9 @@ export function CarouselSlide({
         "carousel-item relative w-full " + (visible ? "block" : "hidden")
       }
     >
-      <ScrollFadeIn rem={true} duration={0.1}>
+      <IntersectionAnimation animation='animate-fadein' rem={true} duration={0.1}>
         <img src={src} className="w-full h-screen object-cover" />
-      </ScrollFadeIn>
+      </IntersectionAnimation>
       <div className="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
         <button
           onClick={() => setCurrent(prevIndex)}

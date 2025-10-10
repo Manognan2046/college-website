@@ -2,15 +2,15 @@
 import React from 'react'
 import { useEffect,useRef } from 'react'
 
-const ScrollFadeIn = ({children,duration=0.4,rem=false}) => {
+const IntersectionAnimation = ({children,duration=0.4,rem=false,animation}) => {
     const ref = useRef(null);
 
     useEffect(()=>{
         const observer = new IntersectionObserver(([entry])=>{
             if(entry.isIntersecting && ref.current){
-                ref.current.classList.add('animate-fadein');
+                ref.current.classList.add(animation);
             }else if(rem){
-                ref.current.classList.remove('animate-fadein');
+                ref.current.classList.remove(animation);
             }
         },{threshold:duration})
         if(ref.current){observer.observe(ref.current)}
@@ -24,4 +24,4 @@ const ScrollFadeIn = ({children,duration=0.4,rem=false}) => {
     )
 }
 
-export default ScrollFadeIn
+export default IntersectionAnimation

@@ -1,9 +1,10 @@
 import React from 'react'
 import logoEdited from '@/app/assets/logo-edited.png'
 import ScrollFadeIn from './animations/ScrollFadeIn'
+import IntersectionAnimation from './animations/IntersectionAnimation'
 const MyFooter = () => {
     return (
-        <ScrollFadeIn><div id='myfooter'>
+        <IntersectionAnimation animation='animate-fadein' ><div id='myfooter'>
             <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
                 <aside>
                     <svg
@@ -63,7 +64,7 @@ const MyFooter = () => {
                     </div>
                 </nav>
             </footer>
-        </div></ScrollFadeIn>
+        </div></IntersectionAnimation>
     )
 }
 

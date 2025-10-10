@@ -58,6 +58,31 @@
     }
   }
 
+  --animate-faderightin: faderightin 1s ease-out forwards;
+
+  @keyframes faderightin{
+    0%{
+      opacity: 0;
+      transform: translateX(100%);
+    }
+    100%{
+      opacity: 100;
+      transform:translateX(0%);
+    }
+  }
+
+  --animate-fadeleftin: fadeleftin 1s ease-out forwards;
+
+  @keyframes fadeleftin{
+    0%{
+      opacity: 0;
+      transform: translateX(-100%);
+    }
+    100%{
+      opacity: 100;
+      transform:translateX(0%);
+    }
+  }
 }
 
 :root {

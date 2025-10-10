@@ -1,4 +1,4 @@
-import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
+import IntersectionAnimation from "@/app/animations/IntersectionAnimation";
 
 import {
   NumbersCarousel,
@@ -7,7 +7,7 @@ import {
 
 export default function Numbers() {
   return (
-    <ScrollFadeIn>
+    <IntersectionAnimation animation='animate-fadein' >
       <div className="w-auto bg-blue-300 flex flex-col items-center justify-center py-10 px-7 m-2">
         <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold">
           Where academia thrives with synergy between fundamental and applied
@@ -29,6 +29,6 @@ export default function Numbers() {
           <NumbersCard number="100+ Courses" text="Accross all departments" />
         </NumbersCarousel>
       </div>
-    </ScrollFadeIn>
+    </IntersectionAnimation>
   );
 }
