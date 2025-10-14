@@ -2,7 +2,6 @@ import React from "react";
 import Image from "next/image";
 import InsCarousel from "@/components/Carousel/InsCarousel";
 import InsCard from "./InstituteOverviewCards/InsCard";
-import ScrollFadeIn from "@/app/animations/ScrollFadeIn";
 import IntersectionAnimation from "@/app/animations/IntersectionAnimation";
 
 const myarr = [1,2,3,5,6,7]

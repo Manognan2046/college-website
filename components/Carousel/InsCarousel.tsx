@@ -13,7 +13,7 @@ export default function InsCarousel({children:slides , autoPlay=false , autoPlay
         return ()=>clearInterval(slide)
     },[])
     return (
-        <div className="overflow-hidden relative h-auto">
+        <div className="overflow-hidden relative">
             <div className="flex transition-all ease-in-out duration-500 w-100" style={{transform:`translateX(-${curr*100}%)`}}>
                 {slides}
             </div>
@@ -24,7 +24,7 @@ export default function InsCarousel({children:slides , autoPlay=false , autoPlay
             <div className="absolute bottom-4 left-0 right-0">
                 <div className="flex gap-2 justify-center items-center">
                     {slides.map((_,i)=>(
-                        <button key={i} onClick={()=>setCurr(i)} className={`cursor-pointer transition-all w-3 h-3 bg-white rounded-full ${curr === i ? 'p-2':'bg-opacity-50'}`}/>
+                        <button key={i} onClick={()=>setCurr(i)} className={`cursor-pointer transition-all w-3 h-3 bg-white rounded-full ${curr === i ? ' border-2 border-gray-500':'bg-opacity-50'}`}/>
                     ))
                     }
                 </div>

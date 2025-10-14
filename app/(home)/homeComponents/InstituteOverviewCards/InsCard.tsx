@@ -40,7 +40,7 @@ const InsCard = ({ cardNo }: { cardNo: number }) => {
     if (cardNo === 10) {
         return (
             <div>
-                <div id='InstituteOverviewTitleCard' className='px-6 py-4 lg:px-6 lg:py-10  mx-2 my-2'>
+                <div id='InstituteOverviewTitleCard' className='px-6 py-4 lg:px-6 lg:py-10  mx-2 my-2 '>
                     <h1 className='text-3xl text-gray-500'>Institute <strong className='text-blue-400'>Overview</strong></h1>
                     <div className='bg-base-300 my-2 w-full h-0.5'/>
                     <p className='mx-1'>The University College of Engineering (UCE) has the distinction of being the oldest and the biggest among the Engineering Colleges of the erstwhile State of Andhra Pradesh. Established in the year 1929, eleven years after the formation of Osmania University. It was the 6th Engineering College to be established in the whole of British India. The College moved to its present permanent building in the year 1947. Today it is the biggest among the campus colleges of Osmania University. The Golden Jubilee of the College was celebrated in 1979, the Diamond Jubilee in 1989 and the Platinum Jubilee in 2004. The College was declared autonomous by the University in 1994 and by UGC in 2010.</p>
@@ -53,7 +53,7 @@ const InsCard = ({ cardNo }: { cardNo: number }) => {
     if (cardNo === 11) {
         return (
             <div>
-                <div id='KeyAspects' className='px-6 py-4 lg:px-6 lg:py-10 mx-2 my-2'>
+                <div id='KeyAspects' className='px-6 py-4 lg:px-6 lg:py-10 mx-2 my-2  md:mt-2'>
                     <h1 className='text-3xl text-gray-500'><strong className='text-blue-400'>Key</strong> Aspects</h1>
                     <div className='bg-base-300 my-2 w-full h-0.5'/>
                     <p className='mx-1'>The University College of Engineering (UCE) has the distinction of being the oldest and the biggest among the Engineering Colleges of the erstwhile State of Andhra Pradesh. Established in the year 1929, eleven years after the formation of Osmania University. It was the 6th Engineering College to be established in the whole of British India. The College moved to its present permanent building in the year 1947. Today it is the biggest among the campus colleges of Osmania University. The Golden Jubilee of the College was celebrated in 1979, the Diamond Jubilee in 1989 and the Platinum Jubilee in 2004. The College was declared autonomous by the University in 1994 and by UGC in 2010.</p>
