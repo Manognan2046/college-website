@@ -9,7 +9,7 @@ import studentClubs from '@/app/assets/college/InstituteOverview/StudentClubs.pn
 import eventsAndFests from '@/app/assets/college/InstituteOverview/eventsAndFests.jpg'
 import BlueButton from '@/components/ui/BlueButton'
 
-const InsCard = ({ cardNo }: { cardNo: number }) => {
+const InsCard = ({ cardNo , addTransition }: { cardNo: number , addTransition:boolean}) => {
     let mysrc = lushGreenCampus;
     let myalt = "Lush Green Campus";
     if (cardNo === 2) {
@@ -77,7 +77,7 @@ const InsCard = ({ cardNo }: { cardNo: number }) => {
     }
 
     return (
-        <Image src={mysrc} alt={myalt} className={'object-cover ease-in-out hover:scale-120 transition-all duration-300 cursor-pointer' + 'overflow-hidden border-none relative'} />      
+        <Image src={mysrc} alt={myalt} className={addTransition===true?'hover:scale-125':' ' + 'object-cover ease-in-out  transition-all duration-300 cursor-pointer border-none'} />      
     )
 }
 
