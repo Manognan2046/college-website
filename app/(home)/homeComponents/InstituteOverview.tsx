@@ -19,7 +19,7 @@ const InstituteOverview = () => {
           </InsCarousel></IntersectionAnimation>
         </div>
         <IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={11}/></IntersectionAnimation>
-        <IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation>
+        <div id="EducationAtUCEOU"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation></div>
       </div>
 
       {/*Medium Screen View*/}
@@ -31,7 +31,7 @@ const InstituteOverview = () => {
             <IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={5}/></IntersectionAnimation>
             <IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={7}/></IntersectionAnimation>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={2}/></IntersectionAnimation></div>
-            <div className="col-span-2 row-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation></div>
+            <div id="EducationAtUCEOU" className="col-span-2 row-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation></div>
             <IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={6}/></IntersectionAnimation>
       </div>
 
@@ -45,7 +45,7 @@ const InstituteOverview = () => {
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={7}/></IntersectionAnimation></div>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={2}/></IntersectionAnimation></div>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={6}/></IntersectionAnimation></div>
-            <div className="col-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation></div>
+            <div id="EducationAtUCEOU" className="col-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard cardNo={12}/></IntersectionAnimation></div>
       </div>
     </div>
   )
