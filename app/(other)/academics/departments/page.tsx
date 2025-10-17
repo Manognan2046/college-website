@@ -1,6 +1,7 @@
 import React from "react";
 
 import DepartmentsCards from "./components/departmentsCards";
+import Link from "next/link";
 
 const departments = () => {
   return (
@@ -10,7 +11,7 @@ const departments = () => {
         <div className="breadcrumbs text-sm pb-5">
           <ul>
             <li>
-              <a href="/">Home</a>
+              <Link href="/">Home</Link>
             </li>
             <li>Departments</li>
           </ul>
