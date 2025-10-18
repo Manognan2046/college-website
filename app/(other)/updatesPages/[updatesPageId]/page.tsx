@@ -1,9 +1,10 @@
 import React from 'react'
 import Link from 'next/link'
 
-const UpdatesPageTemplate = ({params}:{params:{updatesPageId:string}}) => {
-    const linkNames = [['Googlejsssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss','https://www.google.com'],['Youtube','https://www.youtube.com'],['Zoom','https://www.zoom.com']]
-    let heading = params.updatesPageId.split('-')
+const UpdatesPageTemplate = async ({params}:{params:{updatesPageId:string}}) => {
+    const linkNames = [['Google','https://www.google.com'],['Youtube','https://www.youtube.com'],['Zoom','https://www.zoom.com']]
+    const myparams = await params;
+    let heading = myparams.updatesPageId.split('-')
     for(let i=0 ; i < heading.length ; i++){
       heading[i] = heading[i].toUpperCase();
     }
@@ -17,9 +18,9 @@ const UpdatesPageTemplate = ({params}:{params:{updatesPageId:string}}) => {
           </span>
         })}
       </h1>
-      <ul className='mx-5 my-6 overflow-auto'>
+      <ul className='mx-5 my-6'>
         {linkNames.map((el)=>{
-            return <li key={el[1]} className='flex gap-x-1 text-2xl mx-2'>
+            return <li key={el[1]} className='flex gap-x-1 text-2xl mx-2 wrap-break-word my-2'>
                 <div className='w-3 h-3 bg-blue-400 rounded-full my-auto'/><Link className='hover:underline cursor-pointer' href={el[1]}>{el[0]}</Link>
             </li>
         })}
