@@ -21,7 +21,7 @@ const UpdatesPageTemplate = async ({params}:{params:{updatesPageId:string}}) => 
       <ul className='mx-5 my-6'>
         {linkNames.map((el)=>{
             return <li key={el[1]} className='flex gap-x-1 text-2xl mx-2 wrap-break-word my-2'>
-                <div className='w-3 h-3 bg-blue-400 rounded-full my-auto'/><Link className='hover:underline cursor-pointer' href={el[1]}>{el[0]}</Link>
+                <div className='w-3 h-3 bg-blue-white border-2 border-blue-400 rounded-full mx-2 my-auto'/><Link className='hover:underline cursor-pointer' href={el[1]}>{el[0]}</Link>
             </li>
         })}
         </ul>
