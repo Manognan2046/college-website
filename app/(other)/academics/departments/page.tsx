@@ -1,6 +1,6 @@
 import React from "react";
 
-import DepartmentsCards from "./components/departmentsCards";
+import DepartmentsCards from "./[departmentId]/components/departmentsCards";
 import Link from "next/link";
 
 const departments = () => {

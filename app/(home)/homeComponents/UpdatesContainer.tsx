@@ -57,7 +57,7 @@ const UpdatesContainer = () => {
                 <BlueListItem href={'https://www.instagram.com'} name={'Instagram'}/>
                 <BlueListItem href={'https://www.zoom.com'} name={'Zoom'}/>
             </ul>
-            <Link href='/updatesPages/updates'><BlueButton wfull={'full'}>Check All Updates</BlueButton></Link>
+            <Link className='mx-2' href='/updatesPages/updates'><BlueButton wfull={'full'}>Check All Updates</BlueButton></Link>
         </div></IntersectionAnimation>
         <IntersectionAnimation animation='animate-fadein' ><div id='inner-updates-container-2' className='my-auto mx-auto'>
             <h1 className='text-3xl text-balance font-bold mx-2 text-gray-500'>Forth Coming Events</h1>
@@ -75,7 +75,7 @@ const UpdatesContainer = () => {
                 <BlueListItem href={'https://www.linkedin.com'} name={'LinkedIn'}/>
                 <BlueListItem href={'https://www.linkedin.com'} name={'LinkedIn'}/>
             </ul>
-            <Link href='/updatesPages/forth-Coming-Events'><BlueButton wfull='full'>Check All Information about Upcoming Events</BlueButton></Link>
+            <Link className='mx-2' href='/updatesPages/forth-Coming-Events'><BlueButton wfull='full'>Check All Information about Upcoming Events</BlueButton></Link>
         </div></IntersectionAnimation>
         <IntersectionAnimation animation='animate-fadein' ><div id='inner-updates-container-3' className='my-auto mx-auto'>
             <h1 className='text-3xl text-balance font-bold mx-2 text-gray-500'>Results</h1>
@@ -95,7 +95,7 @@ const UpdatesContainer = () => {
                 <BlueListItem href={'https://www.linkedin.com'} name={'LinkedIn'}/>
                 <BlueListItem href={'https://www.linkedin.com'} name={'LinkedIn'}/>
             </ul>
-            <Link href='/updatesPages/results'><BlueButton wfull='full'>View All Information on Results</BlueButton></Link>
+            <Link className='mx-2' href='/updatesPages/results'><BlueButton wfull='full'>View All Information on Results</BlueButton></Link>
         </div></IntersectionAnimation>
         
     </div>
