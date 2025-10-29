@@ -18,8 +18,8 @@ const InstituteOverview = () => {
             })}
           </InsCarousel></IntersectionAnimation>
         </div>
-        <IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={false} cardNo={11}/></IntersectionAnimation>
-        <div id="educationatuceou"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={false} cardNo={12}/></IntersectionAnimation></div>
+        <IntersectionAnimation animation='animate-fadein'><InsCard addTransition={false} cardNo={11}/></IntersectionAnimation>
+        <div><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={false} cardNo={12}/></IntersectionAnimation></div>
       </div>
 
       {/*Medium Screen View*/}
@@ -31,7 +31,7 @@ const InstituteOverview = () => {
             <IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={5}/></IntersectionAnimation>
             <IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={7}/></IntersectionAnimation>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={2}/></IntersectionAnimation></div>
-            <div id="educationatuceou" className="col-span-2 row-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={12}/></IntersectionAnimation></div>
+            <div className="col-span-2 row-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={12}/></IntersectionAnimation></div>
             <IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={6}/></IntersectionAnimation>
       </div>
 
@@ -45,7 +45,7 @@ const InstituteOverview = () => {
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={7}/></IntersectionAnimation></div>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={2}/></IntersectionAnimation></div>
             <div className="my-auto"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={6}/></IntersectionAnimation></div>
-            <div id="educationatuceou" className="col-span-2"><IntersectionAnimation animation='animate-fadein' ><InsCard addTransition={true} cardNo={12}/></IntersectionAnimation></div>
+            <div className="col-span-2"><IntersectionAnimation animation='animate-fadein' ><div id="educationAtUCEOU"><InsCard addTransition={true} cardNo={12}/></div></IntersectionAnimation></div>
       </div>
     </div>
   )
