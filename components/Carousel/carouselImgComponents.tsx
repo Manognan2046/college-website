@@ -2,8 +2,6 @@
 
 import * as React from "react";
 
-import IntersectionAnimation from "@/app/animations/IntersectionAnimation";
-
 const CarouselContext = React.createContext<{
   totalSlides: number;
   current: number;
@@ -82,16 +80,10 @@ export function CarouselSlide({
         "carousel-item relative w-full " + (visible ? "block" : "hidden")
       }
     >
-      <IntersectionAnimation
-        animation="animate-fadein"
-        rem={true}
-        duration={0.1}
-      >
         <img
           src={src}
           className="w-full aspect-[16/10] md:aspect-[16/7] xl:h-screen object-cover"
         />
-      </IntersectionAnimation>
       <div className="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
         <button
           onClick={() => setCurrent(prevIndex)}

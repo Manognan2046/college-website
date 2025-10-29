@@ -10,7 +10,7 @@ export function NumbersCard({
   text: string;
 }) {
   return (
-    <div className="py-10 carousel-item w-full md:w-1/2 lg:w-1/3">
+    <div className="Number-card py-10 carousel-item w-full md:w-1/2 lg:w-1/3">
       <div className="divider divider-horizontal divider-neutral"></div>
 
       <div className="card rounded-box grid h-20 place-items-center">

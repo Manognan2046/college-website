@@ -77,7 +77,7 @@ const InsCard = ({ cardNo , addTransition }: { cardNo: number , addTransition:bo
     }
 
     return (
-        <Image src={mysrc} alt={myalt} className={addTransition===true?'hover:scale-125':' ' + 'object-fit ease-in-out  transition-all duration-300 cursor-pointer border-none w-full h-full'} />      
+        <Image src={mysrc} alt={myalt} className={addTransition===true?'hover:scale-125':' ' + 'INSCard object-fit ease-in-out  transition-all duration-300 cursor-pointer border-none w-full h-full'} />      
     )
 }
 
