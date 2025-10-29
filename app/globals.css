@@ -49,38 +49,53 @@
   /*My Animations*/
   --animate-fadein: fadein 1s ease-out forwards;
 
-  @keyframes fadein{
-    0%{
+  @keyframes fadein {
+    0% {
       opacity: 0;
     }
-    100%{
-      opacity: 100;
+    100% {
+      opacity: 1;
     }
   }
 
   --animate-faderightin: faderightin 1s ease-out forwards;
 
-  @keyframes faderightin{
-    0%{
+  @keyframes faderightin {
+    0% {
       opacity: 0;
       transform: translateX(100%);
     }
-    100%{
-      opacity: 100;
-      transform:translateX(0%);
+    100% {
+      opacity: 1;
+      transform: translateX(0%);
     }
   }
 
   --animate-fadeleftin: fadeleftin 1s ease-out forwards;
 
-  @keyframes fadeleftin{
-    0%{
+  @keyframes fadeleftin {
+    0% {
       opacity: 0;
       transform: translateX(-100%);
     }
-    100%{
-      opacity: 100;
-      transform:translateX(0%);
+    100% {
+      opacity: 1;
+      transform: translateX(0%);
+    }
+  }
+
+  @keyframes grow {
+    to {
+      transform: scale(20);
+    }
+  }
+
+  @keyframes shrink {
+    from {
+      transform: scale(20);
+    }
+    to {
+      transform: scale(0);
     }
   }
 }
@@ -151,17 +166,34 @@
   html {
     scroll-behavior: smooth;
   }
-  .InstituteHover:hover{
+  .InstituteHover:hover {
     transform: scale(1.2);
     transition: all;
     cursor: pointer;
     transition-duration: 300ms;
   }
-  .ListItem{
+  .ListItem {
     text-align: left;
-    padding:5px;
+    padding: 5px;
     font-size: x-large;
     border-style: none;
+    position: relative;
+    overflow: hidden;
   }
 
+  .circle {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background: #1e90ff;
+    border-radius: 50%;
+    transform: scale(0);
+    animation: grow 0.5s ease-out forwards;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .circle.shrink {
+    animation: shrink 0.5s ease-out forwards;
+  }
 }
