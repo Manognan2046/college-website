@@ -1,9 +1,6 @@
 import TotalNavbar from "@/components/Navbar/TotalNavbar";
 
-import {
-  CarouselPlay,
-  CarouselSlide,
-} from "@/components/Carousel/carouselImgComponents"
+import SlickCarousel from "@/components/Carousel/carouselImgComponents";
 
 import slide1 from "@/app/assets/college/slide1.jpg";
 import slide2 from "@/app/assets/college/slide2.jpeg";
@@ -13,12 +10,53 @@ import slide4 from "@/app/assets/college/slide4.png";
 export default function HomeHeader() {
   return (
     <div className="relative w-full max-h-screen overflow-hidden">
-      <CarouselPlay totalSlides={4} autoplay={6000}>
-        <CarouselSlide slideNo={1} src={slide1.src} />
-        <CarouselSlide slideNo={2} src={slide2.src} />
-        <CarouselSlide slideNo={3} src={slide3.src} />
-        <CarouselSlide slideNo={4} src={slide4.src} />
-      </CarouselPlay>
+      {/* build slides as nodes and pass to SlickCarousel (slides prop) */}
+      <SlickCarousel
+        slides={[
+          <div key={1} className="h-screen w-full">
+            <div
+              className="h-full w-full bg-cover bg-center"
+              style={{
+                backgroundImage: `url(${(slide1 as any).src ?? slide1})`,
+              }}
+              role="img"
+              aria-label="Campus slide 1"
+            />
+          </div>,
+          <div key={2} className="h-screen w-full">
+            <div
+              className="h-full w-full bg-cover bg-center"
+              style={{
+                backgroundImage: `url(${(slide2 as any).src ?? slide2})`,
+              }}
+              role="img"
+              aria-label="Campus slide 2"
+            />
+          </div>,
+          <div key={3} className="h-screen w-full">
+            <div
+              className="h-full w-full bg-cover bg-center"
+              style={{
+                backgroundImage: `url(${(slide3 as any).src ?? slide3})`,
+              }}
+              role="img"
+              aria-label="Campus slide 3"
+            />
+          </div>,
+          <div key={4} className="h-screen w-full">
+            <div
+              className="h-full w-full bg-cover bg-center"
+              style={{
+                backgroundImage: `url(${(slide4 as any).src ?? slide4})`,
+              }}
+              role="img"
+              aria-label="Campus slide 4"
+            />
+          </div>,
+        ]}
+        autoplay
+        autoplaySpeed={5000}
+      />
 
       <div className="absolute top-0 left-0 w-full">
         <header className="sticky top-0 w-full border-0 bg-gradient-to-b from-black/80 to-transparent z-50">
