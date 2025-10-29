@@ -2,11 +2,11 @@
 import React, { useLayoutEffect } from "react";
 import gsap from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
-import BlueButton from "@/components/ui/BlueButton";
 import BlueListItem from "@/components/ui/BlueListItem";
+import BlueButton from "@/components/ui/BlueButton";
 import Link from "next/link";
 
-const UpdatesContainer = () => {
+export default function UpdatesContainer() {
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
 
@@ -16,7 +16,7 @@ const UpdatesContainer = () => {
         { y: 80 },
         {
           y: 0,
-          stagger:0.1,
+          stagger: 0.1,
           ease: "power2.out",
           scrollTrigger: {
             trigger: ".lists",
@@ -31,19 +31,21 @@ const UpdatesContainer = () => {
   }, []);
 
   return (
-    <div className="container grid my-20 grid-cols-1 md:grid-cols-3 gap-6 mx-auto items-start">
-      <Updates />
-      <Events />
-      <Results />
+    <div className="m-5">
+      <div className="container grid grid-cols-1 md:grid-cols-3 gap-6 mx-auto items-start">
+        <Updates />
+        <Events />
+        <Results />
+      </div>
     </div>
   );
-};
+}
 
 export function Updates() {
   return (
     <div
       id="inner-updates-container-1"
-      className="lists item flex flex-col items-start bg-white dark:bg-slate-800 rounded-lg shadow-md p-6 w-full"
+      className=" lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
       <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
         Updates
@@ -57,17 +59,17 @@ export function Updates() {
         <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
       </ul>
       <Link href="/updatesPages/updates" className="w-full">
-        <BlueButton wfull={"full"}>Check All Updates</BlueButton>
+        <BlueButton>Check All Updates</BlueButton>
       </Link>
     </div>
   );
 }
 
-export function Events() {
+function Events() {
   return (
     <div
       id="inner-updates-container-2"
-      className="lists item flex flex-col items-start bg-white dark:bg-slate-800 rounded-lg shadow-md p-6 w-full"
+      className=" lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
       <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
         Forth Coming Events
@@ -87,7 +89,7 @@ export function Events() {
         <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
       </ul>
       <Link href="/updatesPages/forth-Coming-Events" className="w-full">
-        <BlueButton wfull="full">
+        <BlueButton>
           Check All Information about Upcoming Events
         </BlueButton>
       </Link>
@@ -95,11 +97,11 @@ export function Events() {
   );
 }
 
-export function Results() {
+function Results() {
   return (
     <div
       id="inner-updates-container-3"
-      className="lists item flex flex-col items-start bg-white dark:bg-slate-800 rounded-lg shadow-md p-6 w-full"
+      className=" lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
       <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
         Results
@@ -121,10 +123,10 @@ export function Results() {
         <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
       </ul>
       <Link href="/updatesPages/results" className="w-full">
-        <BlueButton wfull="full">View All Information on Results</BlueButton>
+        <BlueButton>View All Information on Results</BlueButton>
       </Link>
     </div>
   );
 }
 
-export default UpdatesContainer;
+
