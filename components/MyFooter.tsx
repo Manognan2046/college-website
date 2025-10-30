@@ -1,32 +1,29 @@
 "use client";
-import React, { use, useEffect, useRef } from "react";
-import gsap from "gsap";
-import ScrollTrigger from "gsap/ScrollTrigger";
 
 const MyFooter = () => {
-//   gsap.registerPlugin(ScrollTrigger);
+  //   gsap.registerPlugin(ScrollTrigger);
 
-//   useEffect(() => {
-//     const ctx = gsap.context(() => {
-//       gsap.fromTo(
-//         ".myFooter",
-//         { autoAlpha: 0, y: 16 },
-//         {
-//           autoAlpha: 1,
-//           y: 0,
-//           duration: 0.5,
-//           stagger: 0.5,
-//           ease: "power2.out",
-//           scrollTrigger: {
-//             trigger: ".container",
-//             start: "top 70%",
-//             toggleActions: "play none none reverse",
-//           },
-//         }
-//       );
-//     });
-//     ctx.revert();
-//   });
+  //   useEffect(() => {
+  //     const ctx = gsap.context(() => {
+  //       gsap.fromTo(
+  //         ".myFooter",
+  //         { autoAlpha: 0, y: 16 },
+  //         {
+  //           autoAlpha: 1,
+  //           y: 0,
+  //           duration: 0.5,
+  //           stagger: 0.5,
+  //           ease: "power2.out",
+  //           scrollTrigger: {
+  //             trigger: ".container",
+  //             start: "top 70%",
+  //             toggleActions: "play none none reverse",
+  //           },
+  //         }
+  //       );
+  //     });
+  //     ctx.revert();
+  //   });
 
   return (
     <div id="myfooter">

@@ -1,0 +1,17 @@
+import mongoose from "mongoose";
+
+const StudentSchema = new mongoose.Schema(
+  {
+    name: { type: String, required: true },
+    rollNumber: { type: String },
+    email: { type: String },
+    year: { type: Number },
+    department: { type: mongoose.Schema.Types.ObjectId, ref: "Department" },
+  },
+  { timestamps: true }
+);
+
+const Student =
+  mongoose.models.Student || mongoose.model("Student", StudentSchema);
+
+export default Student;

@@ -1,7 +1,6 @@
 import "../globals.css";
-import MyFooter from "../MyFooter";
+import MyFooter from "../../components/MyFooter";
 import SolidNavbar from "@/components/Navbar/SolidNavbar";
-
 
 export default function RootLayout({
   children,
@@ -9,10 +8,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-      <>
-        <SolidNavbar/>
-        {children}
-        <MyFooter />
-      </>
+    <>
+      <SolidNavbar />
+      {children}
+      <MyFooter />
+    </>
   );
 }
