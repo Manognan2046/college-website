@@ -9,6 +9,8 @@
     "start": "next start",
     "lint": "eslint",
     "seed": "node scripts/seed.mjs",
+    "add:cse:faculty": "node scripts/add-cse-faculty.mjs",
+    "update:cse:dept": "node scripts/update-cse-dept.mjs",
     "dev:seed": "npm run seed; npm run dev"
   },
   "dependencies": {
