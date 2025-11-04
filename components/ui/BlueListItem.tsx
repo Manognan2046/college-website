@@ -36,7 +36,7 @@ const BlueListItem = ({ href, name }: { href: string; name: string }) => {
 
       listItem.appendChild(circle);
       hoverTimeoutRef.current = null;
-    }, 500);
+    }, 200);
   };
 
   const handleMouseMove = (e: React.MouseEvent<HTMLLIElement>) => {
@@ -86,8 +86,8 @@ const BlueListItem = ({ href, name }: { href: string; name: string }) => {
         onMouseLeave={handleMouseLeave}
         onMouseMove={handleMouseMove}
       >
-        <span className="relative z-10 flex transition-all duration-300 ease-in group-hover:delay-500 group-hover:text-white">
-          <div className="rounded-full my-auto mx-2 transition-colors duration-300 ease-in group-hover:delay-500 group-hover:text-white">
+        <span className="relative z-10 flex transition-all duration-300 ease-in group-hover:delay-200 group-hover:text-white">
+          <div className="rounded-full my-auto mx-2 transition-colors duration-300 ease-in group-hover:delay-200 group-hover:text-white">
             <Link2Icon />
           </div>
           {name}
