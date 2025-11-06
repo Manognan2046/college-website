@@ -1,5 +1,5 @@
-import connect from "../../../lib/mongoose";
-import Department from "../../../models/Department";
+import connect from "../../../lib/mongoose.js";
+import Department from "../../../models/Department.js";
 import { NextResponse } from "next/server";
 
 export async function GET() {

@@ -1,5 +1,5 @@
-import connectionToDB from "../../../lib/mongoose";
-import User from "../../../models/User";
+import connectionToDB from "../../../lib/mongoose.js";
+import User from "../../../models/User.js";
 import { NextResponse } from "next/server";
 
 export async function POST(request) {

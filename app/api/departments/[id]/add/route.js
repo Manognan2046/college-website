@@ -1,8 +1,8 @@
-import connect from "../../../../lib/mongoose";
-import Department from "../../../../models/Department";
-import Course from "../../../../models/Course";
-import Student from "../../../../models/Student";
-import Faculty from "../../../../models/Faculty";
+import connect from "../../../../../lib/mongoose.js";
+import Department from "../../../../../models/Department.js";
+import Course from "../../../../../models/Course.js";
+import Student from "../../../../../models/Student.js";
+import Faculty from "../../../../../models/Faculty.js";
 import { NextResponse } from "next/server";
 
 export async function POST(request, { params }) {

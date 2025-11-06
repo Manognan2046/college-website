@@ -1,14 +1,14 @@
 import React from "react";
 // @ts-ignore
-import connect from "../../../../lib/mongoose";
+import connect from "../../../../lib/mongoose.js";
 // @ts-ignore
-import Department from "../../../../models/Department";
+import Department from "../../../../models/Department.js";
 // @ts-ignore
-import Course from "../../../../models/Course";
+import Course from "../../../../models/Course.js";
 // @ts-ignore
-import Student from "../../../../models/Student";
+import Student from "../../../../models/Student.js";
 // @ts-ignore
-import Faculty from "../../../../models/Faculty";
+import Faculty from "../../../../models/Faculty.js";
 
 type Props = {
   params: Promise<{ departmentId: string }>;
