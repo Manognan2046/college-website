@@ -6,11 +6,11 @@ import MyFooter from "@/components/MyFooter";
 
 type Props = {
   children: React.ReactNode;
-  params: { departmentId: string };
+  params: Promise<{ departmentId: string }>;
 };
 
 export default async function DepartmentLayout({ children, params }: Props) {
-  const { departmentId } = params;
+  const { departmentId } = await params;
   await connect();
 
   const dept = await Department.findOne({ code: departmentId })
