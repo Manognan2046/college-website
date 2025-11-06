@@ -196,6 +196,18 @@ export function NavbarMenu({
   };
 
   // Desktop dropdown only (mobile handled by Accordion wrapper)
+  // If the menu only has one item and its label matches the menu label,
+  // render a plain link (no dropdown) to avoid redundancy.
+  const isSingleDirectLink = items.length === 1 && items[0].label === label;
+
+  if (isSingleDirectLink) {
+    return (
+      <div className="relative z-40">
+        <NavbarLink href={items[0].href}>{label}</NavbarLink>
+      </div>
+    );
+  }
+
   return (
     <Menu as="div" className="relative z-40">
       {({ open }) => (

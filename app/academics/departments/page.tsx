@@ -1,4 +1,4 @@
-import React from "react";
+ import React from "react";
 
 import DepartmentsCards from "./components/departmentsCards";
 import Link from "next/link";
