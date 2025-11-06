@@ -1,8 +1,16 @@
-'use client';
-import { ChevronLeft , ChevronRight} from "lucide-react"
-import { useState,useEffect } from "react";
+"use client";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useState, useEffect } from "react";
 
-export default function InsCarousel({children:slides , autoPlay=false , autoPlayDuration=5000}) {
+export default function InsCarousel({
+    children: slides,
+    autoPlay = false,
+    autoPlayDuration = 5000,
+}: {
+    children: React.ReactNode[];
+    autoPlay?: boolean;
+    autoPlayDuration?: number;
+}) {
     const [curr,setCurr] = useState(1);
     const prev = ()=>setCurr((curr)=>(curr === 0 ? slides.length-1:curr-1))
     const next = ()=>setCurr((curr)=>(curr === slides.length-1 ? 0:curr+1))
