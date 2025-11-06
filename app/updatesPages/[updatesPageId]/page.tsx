@@ -12,10 +12,7 @@ const UpdatesPageTemplate = async ({
     ["Zoom", "https://www.zoom.com"],
   ];
   const myparams = await params;
-  let heading = myparams.updatesPageId.split("-");
-  for (let i = 0; i < heading.length; i++) {
-    heading[i] = heading[i].toUpperCase();
-  }
+  const heading = myparams.updatesPageId.split("-").map((h) => h.toUpperCase());
   return (
     <div className="min-h-screen">
       <h1 className="bg-blue-300 py-2 pb-5 px-6 pt-6 font-bold text-2xl select-none font-mono border-accent text-start text-white">

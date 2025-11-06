@@ -1,13 +1,9 @@
+/* eslint-disable @typescript-eslint/no-explicit-any, @typescript-eslint/ban-ts-comment */
 import React from "react";
-// @ts-ignore
 import connect from "../../../../lib/mongoose.js";
-// @ts-ignore
 import Department from "../../../../models/Department.js";
-// @ts-ignore
 import Course from "../../../../models/Course.js";
-// @ts-ignore
 import Student from "../../../../models/Student.js";
-// @ts-ignore
 import Faculty from "../../../../models/Faculty.js";
 
 type Props = {

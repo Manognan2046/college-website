@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import TotalNavbar from "@/components/Navbar/TotalNavbar";
 
 import SlickCarousel from "@/components/Carousel/carouselImgComponents";

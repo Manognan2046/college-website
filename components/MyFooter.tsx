@@ -1,5 +1,6 @@
+/* eslint-disable react/no-unescaped-entities, @next/next/no-html-link-for-pages */
 "use client";
-import logo from "../app/assets/logo/logo-white2.png"
+import logo from "../app/assets/logo/logo-white2.png";
 
 const MyFooter = () => {
   //   gsap.registerPlugin(ScrollTrigger);
