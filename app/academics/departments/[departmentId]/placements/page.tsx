@@ -1,11 +1,13 @@
 import React from "react";
-import connect from "../../../../lib/mongoose.js";
-import Department from "../../../../models/Department.js";
+import connect from "../../../../../lib/mongoose.js";
+import Department from "@/models/Department.js";
 
 export default async function PlacementsPage({ params }: { params: { departmentId: string } }) {
   const { departmentId } = params;
   await connect();
-  const dept = await Department.findOne({ code: departmentId }).lean().exec();
+  const dept = await Department.findOne({ code: departmentId }).lean().exec() as unkown as {
+    name?: string;
+  };
   if (!dept) return <div className="py-20 px-4">Department not found</div>;
 
   const placements: any[] = (dept as any).placements || [];
