@@ -8,7 +8,7 @@ type SlideItem = string | React.ReactNode;
 export default function SlickCarousel({
   slides,
   autoplay = true,
-  autoplaySpeed = 1000,
+  autoplaySpeed = 500,
 }: {
   slides: SlideItem[];
   autoplay?: boolean;
@@ -17,7 +17,7 @@ export default function SlickCarousel({
   const settings = {
     dots: false,
     infinite: true,
-    speed: 600,
+    speed: 500,
     slidesToShow: 1,
     slidesToScroll: 1,
     fade: true,

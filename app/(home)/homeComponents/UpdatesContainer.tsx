@@ -47,7 +47,7 @@ export function Updates() {
       id="inner-updates-container-1"
       className="h-full lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
-      <div className="h-full">
+      <div className="h-full w-full">
         <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
           Updates
         </h1>
@@ -73,26 +73,28 @@ function Events() {
       id="inner-updates-container-2"
       className=" lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
-      <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
-        Forth Coming Events
-      </h1>
-      <div className="w-full max-w-full h-0.5 bg-black my-2" />
-      <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
-        <BlueListItem href={"https://www.google.com"} name={"Google"} />
-        <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
-        <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
-        <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
-        <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
-        <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-      </ul>
-      <Link href="/updatesPages/forth-Coming-Events" className="w-full">
-        <BlueButton>Check All Information about Upcoming Events</BlueButton>
-      </Link>
+      <div className="h-full w-full">
+        <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
+          Forth Coming Events
+        </h1>
+        <div className="w-full max-w-full h-0.5 bg-black my-2" />
+        <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
+          <BlueListItem href={"https://www.google.com"} name={"Google"} />
+          <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
+          <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
+          <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
+          <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
+          <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+        </ul>
+        <Link href="/updatesPages/forth-Coming-Events" className="w-full">
+          <BlueButton>Check All Information about Upcoming Events</BlueButton>
+        </Link>
+      </div>
     </div>
   );
 }
@@ -103,28 +105,30 @@ function Results() {
       id="inner-updates-container-3"
       className=" lists item flex flex-col items-start bg-white dark:bg-slate-800 border-2 p-6 w-full"
     >
-      <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
-        Results
-      </h1>
-      <div className="w-full max-w-full h-0.5 bg-black my-2" />
-      <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
-        <BlueListItem href={"https://www.google.com"} name={"Google"} />
-        <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
-        <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
-        <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
-        <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
-        <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-        <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-      </ul>
-      <Link href="/updatesPages/results" className="w-full">
-        <BlueButton>View All Information on Results</BlueButton>
-      </Link>
+      <div className="h-full w-full">
+        <h1 className="text-3xl text-balance font-bold mx-0 text-gray-500 text-left">
+          Results
+        </h1>
+        <div className="w-full max-w-full h-0.5 bg-black my-2" />
+        <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
+          <BlueListItem href={"https://www.google.com"} name={"Google"} />
+          <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
+          <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
+          <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
+          <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
+          <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+        </ul>
+        <Link href="/updatesPages/results" className="w-full">
+          <BlueButton>View All Information on Results</BlueButton>
+        </Link>
+      </div>
     </div>
   );
 }

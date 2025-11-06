@@ -81,7 +81,7 @@ const BlueListItem = ({ href, name }: { href: string; name: string }) => {
     <a href={href}>
       <li
         ref={listItemRef}
-        className="relative cursor-pointer group ListItem overflow-hidden"
+        className="w-full relative cursor-pointer group ListItem overflow-hidden"
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
         onMouseMove={handleMouseMove}
