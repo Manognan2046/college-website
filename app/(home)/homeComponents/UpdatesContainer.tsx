@@ -6,6 +6,70 @@ import BlueListItem from "@/components/ui/BlueListItem";
 import BlueButton from "@/components/ui/BlueButton";
 import Link from "next/link";
 
+const fakeUpdates = [
+  {
+    id: "u1",
+    title: "Admission Notice 2025",
+    href: "/updatesPages/admission-2025",
+  },
+  {
+    id: "u2",
+    title: "Semester Exams Schedule",
+    href: "/updatesPages/exam-schedule",
+  },
+  {
+    id: "u3",
+    title: "New Research Grant Awarded",
+    href: "/updatesPages/research-grant",
+  },
+  {
+    id: "u4",
+    title: "Alumni Meet 2025",
+    href: "/updatesPages/alumni-meet-2025",
+  },
+  {
+    id: "u5",
+    title: "Holiday Notice: Diwali",
+    href: "/updatesPages/diwali-holiday",
+  },
+];
+
+const fakeEvents = [
+  {
+    id: "e1",
+    title: "Tech Symposium 2025",
+    href: "/updatesPages/tech-symposium-2025",
+  },
+  {
+    id: "e2",
+    title: "Industrial Visit: ABC Corp",
+    href: "/updatesPages/industrial-visit-abc",
+  },
+  {
+    id: "e3",
+    title: "Convocation Dates Announced",
+    href: "/updatesPages/convocation-2025",
+  },
+];
+
+const fakeResults = [
+  {
+    id: "r1",
+    title: "B.Tech Sem I Results",
+    href: "/updatesPages/btech-sem1-results",
+  },
+  {
+    id: "r2",
+    title: "M.Tech Project Results",
+    href: "/updatesPages/mtech-project-results",
+  },
+  {
+    id: "r3",
+    title: "PhD Viva Results",
+    href: "/updatesPages/phd-viva-results",
+  },
+];
+
 export default function UpdatesContainer() {
   useLayoutEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
@@ -53,11 +117,9 @@ export function Updates() {
         </h1>
         <div className="w-full max-w-full h-0.5 bg-black my-2" />
         <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
-          <BlueListItem href={"https://www.google.com"} name={"Google"} />
-          <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
-          <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
-          <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
-          <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
+          {fakeUpdates.map((u) => (
+            <BlueListItem key={u.id} href={u.href} name={u.title} />
+          ))}
         </ul>
       </div>
       <Link href="/updatesPages/updates" className="w-full">
@@ -79,17 +141,9 @@ function Events() {
         </h1>
         <div className="w-full max-w-full h-0.5 bg-black my-2" />
         <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
-          <BlueListItem href={"https://www.google.com"} name={"Google"} />
-          <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
-          <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
-          <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
-          <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
-          <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          {fakeEvents.map((e) => (
+            <BlueListItem key={e.id} href={e.href} name={e.title} />
+          ))}
         </ul>
         <Link href="/updatesPages/forth-Coming-Events" className="w-full">
           <BlueButton>Check All Information about Upcoming Events</BlueButton>
@@ -111,19 +165,9 @@ function Results() {
         </h1>
         <div className="w-full max-w-full h-0.5 bg-black my-2" />
         <ul className="w-full min-h-60 max-h-100 overflow-hidden my-5 mx-0 space-y-2">
-          <BlueListItem href={"https://www.google.com"} name={"Google"} />
-          <BlueListItem href={"https://www.youtube.com"} name={"Youtube"} />
-          <BlueListItem href={"https://www.facebook.com"} name={"Facebook"} />
-          <BlueListItem href={"https://www.instagram.com"} name={"Instagram"} />
-          <BlueListItem href={"https://www.zoom.com"} name={"Zoom"} />
-          <BlueListItem href={"https://www.twitter.com"} name={"Twitter"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
-          <BlueListItem href={"https://www.linkedin.com"} name={"LinkedIn"} />
+          {fakeResults.map((r) => (
+            <BlueListItem key={r.id} href={r.href} name={r.title} />
+          ))}
         </ul>
         <Link href="/updatesPages/results" className="w-full">
           <BlueButton>View All Information on Results</BlueButton>
