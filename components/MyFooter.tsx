@@ -28,7 +28,7 @@ const MyFooter = () => {
   //   });
 
   return (
-    <footer id="myfooter" className="bg-gray-900 text-gray-100">
+    <footer id="myfooter" className="bg-gray-900 text-gray-100 bottom-0">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="flex flex-col gap-3">

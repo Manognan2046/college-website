@@ -3,7 +3,7 @@ import Image from "next/image";
 import library from "@/app/assets/college/InstituteOverview/library.png";
 import collegeBanner from "@/app/assets/college/InstituteOverview/college-banner.jpg";
 import lushGreenCampus from "@/app/assets/college/InstituteOverview/lushGreenCampus.png";
-import placements from "@/app/assets/college/InstituteOverview/placements.jpg";
+import placements from "@/app/assets/college/InstituteOverview/placements.png";
 import alumni from "@/app/assets/college/InstituteOverview/alumni.png";
 import studentClubs from "@/app/assets/college/InstituteOverview/StudentClubs.png";
 import eventsAndFests from "@/app/assets/college/InstituteOverview/eventsAndFests.jpg";
