@@ -70,15 +70,24 @@ export function Navbar({ menus = [] }: { menus?: NavbarMenuData[] }) {
 
         {/* Desktop */}
         <div className="hidden flex-col items-end flex-1 space-x-6 relative z-40 xl:flex">
-          <Image
-            src={nacc}
-            alt="College Logo"
-            width={320}
-            height={120}
-            priority
-            unoptimized={false}
-            className="w-auto xl:w-40 h-auto object-contain"
-          />
+          <div className="flex items-center space-x-4">
+            <Image
+              src={nacc}
+              alt="College Logo"
+              width={320}
+              height={120}
+              priority
+              unoptimized={false}
+              className="w-auto xl:w-40 h-auto object-contain"
+            />
+            <Link
+              href="/student-login"
+              className="ml-2 inline-flex items-center rounded bg-blue-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-blue-700 transition-colors"
+              aria-label="Student login"
+            >
+              Student Login
+            </Link>
+          </div>
           <nav className="flex w-full items-center justify-end space-x-6">
             <div className="flex items-center space-x-6">
               {leftMenus.map((menu) => (
